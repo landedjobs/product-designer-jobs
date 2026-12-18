@@ -1,5 +1,550 @@
 [
   {
+    "dedupeKey": "job:57847a0c-ce1d-4de6-983f-d24fa88aa458",
+    "companyId": "company_b82b7f4dca3f8e6ff806471b33a5cead",
+    "company": "OKX",
+    "companyDomain": "okx.com",
+    "role": "Senior Visual Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/57847a0c-ce1d-4de6-983f-d24fa88aa458?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A57847a0c-ce1d-4de6-983f-d24fa88aa458",
+    "location": "San Jose, CA · Singapore",
+    "locations": [
+      "San Jose, CA",
+      "Singapore"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-17T19:02:47.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Crypto 50",
+      "$25B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:1e2623df-a9a2-465c-900b-0e18498a5a4f",
+    "companyId": "company_d2b3670efa18a07238d4fc11bdf5af6d",
+    "company": "Pacific Fusion",
+    "companyDomain": "pacificfusion.com",
+    "role": "Senior Industrial Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/1e2623df-a9a2-465c-900b-0e18498a5a4f?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A1e2623df-a9a2-465c-900b-0e18498a5a4f",
+    "location": "San Leandro, CA",
+    "locations": [
+      "San Leandro, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "usability testing"
+    ],
+    "posted": "2026-12-17T17:38:13.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp ClimateTech 50",
+      "$1B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4c2fb9de-cf7a-42c4-93e4-2adbcc2435f6",
+    "companyId": "company_8333eb4073192d57cffad4d658223694",
+    "company": "Skydio",
+    "companyDomain": "skydio.com",
+    "role": "Senior Brand Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/4c2fb9de-cf7a-42c4-93e4-2adbcc2435f6?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A4c2fb9de-cf7a-42c4-93e4-2adbcc2435f6",
+    "location": "San Mateo, CA",
+    "locations": [
+      "San Mateo, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-17T01:02:32.182Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$4.4B valuation",
+      "Series F"
+    ]
+  },
+  {
+    "dedupeKey": "job:b77b6f14-1925-4a9d-a018-b6fe4bb65631",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "Product Design Manager: Networking & Console",
+    "applyUrl": "https://www.landed.jobs/jobs/b77b6f14-1925-4a9d-a018-b6fe4bb65631?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab77b6f14-1925-4a9d-a018-b6fe4bb65631",
+    "location": "🌐 Remote (US, Canada)",
+    "locations": [
+      "US",
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T22:58:08.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f1bde811-44ff-4bae-a244-73b3aca5df34",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "Product Design Manager: Networking & Console",
+    "applyUrl": "https://www.landed.jobs/jobs/f1bde811-44ff-4bae-a244-73b3aca5df34?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af1bde811-44ff-4bae-a244-73b3aca5df34",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T22:58:05.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:ef7c9a55-1470-4264-bbb8-49cb12253b0a",
+    "companyId": "company_94a466ae155a856bd0ccc965de8384fe",
+    "company": "Abridge",
+    "companyDomain": "abridge.com",
+    "role": "Member of Design Staff, New Bets",
+    "applyUrl": "https://www.landed.jobs/jobs/ef7c9a55-1470-4264-bbb8-49cb12253b0a?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aef7c9a55-1470-4264-bbb8-49cb12253b0a",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "staff",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-16T21:14:44.588Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp HealthTech 50",
+      "$5.3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:e0a0a3af-3cd8-4f6c-b7fa-ac5099eea8ff",
+    "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
+    "company": "Anduril Industries",
+    "companyDomain": "anduril.com",
+    "role": "Senior Product Designer, Mission Autonomy",
+    "applyUrl": "https://www.landed.jobs/jobs/e0a0a3af-3cd8-4f6c-b7fa-ac5099eea8ff?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae0a0a3af-3cd8-4f6c-b7fa-ac5099eea8ff",
+    "location": "Boston, MA · Seattle, WA",
+    "locations": [
+      "Boston, MA",
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "usability testing"
+    ],
+    "posted": "2026-12-16T20:49:54.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$61B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b57ee21c-b0f0-4f57-9947-a568d4a27b72",
+    "companyId": "company_836ffd48c7b0e62aeefda44a2ffcbb1c",
+    "company": "Anduril Industries",
+    "companyDomain": "anduril.com",
+    "role": "Senior Product Designer, Mission Autonomy",
+    "applyUrl": "https://www.landed.jobs/jobs/b57ee21c-b0f0-4f57-9947-a568d4a27b72?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab57ee21c-b0f0-4f57-9947-a568d4a27b72",
+    "location": "Seattle, WA",
+    "locations": [
+      "Seattle, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "usability testing"
+    ],
+    "posted": "2026-12-16T20:49:16.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$61B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:559668dd-8f0e-47e2-9f98-d27a28cbcb18",
+    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
+    "company": "OpenAI",
+    "companyDomain": "openai.com",
+    "role": "Head of Design, Enterprise Verticals",
+    "applyUrl": "https://www.landed.jobs/jobs/559668dd-8f0e-47e2-9f98-d27a28cbcb18?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A559668dd-8f0e-47e2-9f98-d27a28cbcb18",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-16T18:34:51.758Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$852B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:1671aaee-6231-4c52-94cc-848df4aebe79",
+    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
+    "company": "GitLab",
+    "companyDomain": "gitlab.com",
+    "role": "Senior UX Designer, Marketing",
+    "applyUrl": "https://www.landed.jobs/jobs/1671aaee-6231-4c52-94cc-848df4aebe79?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A1671aaee-6231-4c52-94cc-848df4aebe79",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Figma",
+      "A/B testing"
+    ],
+    "posted": "2026-12-16T16:51:18.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$5.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:4a570ac4-2240-4ec5-a3cb-09a5a9fc387e",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Design Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/4a570ac4-2240-4ec5-a3cb-09a5a9fc387e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A4a570ac4-2240-4ec5-a3cb-09a5a9fc387e",
+    "location": "Canada · US",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-16T15:09:39.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b65e3e3f-bb3c-45bc-bda9-bc7fc5dfae38",
+    "companyId": "company_cf2799c784ad33ec72fc0f94655b0a00",
+    "company": "Elastic",
+    "companyDomain": "elastic.co",
+    "role": "Senior Product Design Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/b65e3e3f-bb3c-45bc-bda9-bc7fc5dfae38?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab65e3e3f-bb3c-45bc-bda9-bc7fc5dfae38",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-16T15:08:03.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$6.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:b4012e35-52ff-49ba-8745-7d47c9981c89",
+    "companyId": "company_d07196d6edfe1d070e05253f4ac1c552",
+    "company": "Airwallex",
+    "companyDomain": "airwallex.com",
+    "role": "Director, Product Design, Kai",
+    "applyUrl": "https://www.landed.jobs/jobs/b4012e35-52ff-49ba-8745-7d47c9981c89?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab4012e35-52ff-49ba-8745-7d47c9981c89",
+    "location": "San Francisco, CA · Seattle, WA",
+    "locations": [
+      "San Francisco, CA",
+      "Seattle, WA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-16T03:13:20.376Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$11B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:67fa473d-1468-47c4-8ee2-c79b586cee69",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "Product Designer, Aperture",
+    "applyUrl": "https://www.landed.jobs/jobs/67fa473d-1468-47c4-8ee2-c79b586cee69?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A67fa473d-1468-47c4-8ee2-c79b586cee69",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-16T01:22:36.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:80fcfaf9-613c-4fd4-b071-80ac486e0ef5",
+    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
+    "company": "Tailscale",
+    "companyDomain": "tailscale.com",
+    "role": "Product Designer, Aperture",
+    "applyUrl": "https://www.landed.jobs/jobs/80fcfaf9-613c-4fd4-b071-80ac486e0ef5?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A80fcfaf9-613c-4fd4-b071-80ac486e0ef5",
+    "location": "🌐 Remote (US, Canada)",
+    "locations": [
+      "US",
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-16T01:22:34.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Open Source 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a3d9fb5f-5c7a-483e-a229-01125389f5d0",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "User Interface/User Experience Principal Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/a3d9fb5f-5c7a-483e-a229-01125389f5d0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa3d9fb5f-5c7a-483e-a229-01125389f5d0",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:e95a4e65-0a3f-4200-bfbf-c786c5bcf695",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Summer 2027 Intern - Slack Research, PhD",
+    "applyUrl": "https://www.landed.jobs/jobs/e95a4e65-0a3f-4200-bfbf-c786c5bcf695?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae95a4e65-0a3f-4200-bfbf-c786c5bcf695",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "intern",
+    "skills": [
+      "go",
+      "usability testing"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:856bc792-a758-43b9-9aa4-2462e317c51a",
+    "companyId": "company_f9ba2fb791e80b4c4dbe7c06f844338b",
+    "company": "Superhuman",
+    "companyDomain": "superhuman.com",
+    "role": "Staff Brand Experience Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/856bc792-a758-43b9-9aa4-2462e317c51a?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A856bc792-a758-43b9-9aa4-2462e317c51a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "staff",
+    "skills": [
+      "Go",
+      "Figma",
+      "AI agents"
+    ],
+    "posted": "2026-12-15T21:51:16.317Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$13B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3045ae66-05a1-412b-80c9-8bcf0e728656",
+    "companyId": "company_e04099030259d808974d007b3c1462dd",
+    "company": "Rightway",
+    "companyDomain": "rightwayhealthcare.com",
+    "role": "Director of Product Design",
+    "applyUrl": "https://www.landed.jobs/jobs/3045ae66-05a1-412b-80c9-8bcf0e728656?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3045ae66-05a1-412b-80c9-8bcf0e728656",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "director",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-15T19:06:04.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "$1B valuation",
+      "Series C"
+    ]
+  },
+  {
+    "dedupeKey": "job:b68a1020-ccda-4a28-aecf-b6856161a280",
+    "companyId": "company_29e560c976988b882f3fed2d9f0c0c7c",
+    "company": "Cape",
+    "companyDomain": "cape.co",
+    "role": "Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/b68a1020-ccda-4a28-aecf-b6856161a280?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab68a1020-ccda-4a28-aecf-b6856161a280",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T18:45:58.258Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$900M valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:59ef9f30-d602-4a2e-a16e-26f35fbc2fc3",
+    "companyId": "company_f9ba2fb791e80b4c4dbe7c06f844338b",
+    "company": "Superhuman",
+    "companyDomain": "superhuman.com",
+    "role": "Senior Product Designer, Go Enterprise Experiences",
+    "applyUrl": "https://www.landed.jobs/jobs/59ef9f30-d602-4a2e-a16e-26f35fbc2fc3?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A59ef9f30-d602-4a2e-a16e-26f35fbc2fc3",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Go"
+    ],
+    "posted": "2026-12-15T17:56:56.665Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$13B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f9dbbc44-9f35-4c02-8530-1948db357523",
+    "companyId": "company_8c529411bc82bdba1703ca5df2acec3c",
+    "company": "Intuitive",
+    "companyDomain": "intuitive.com",
+    "role": "Senior Interaction Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/f9dbbc44-9f35-4c02-8530-1948db357523?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af9dbbc44-9f35-4c02-8530-1948db357523",
+    "location": "Sunnyvale, CA",
+    "locations": [
+      "Sunnyvale, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T16:55:44.196Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$13.7B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:e5054c4d-a108-4e8a-9cb9-0229d1f1b477",
     "companyId": "company_a3376e033b100e6187c12f26f1d7a32c",
     "company": "Mercury",
@@ -46,6 +591,32 @@
     "companyBadges": [
       "TrueUp Power 50",
       "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:59779ae7-425d-4f2c-b142-c4e22b8ca6fe",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Sr Director Product Design , Messaging",
+    "applyUrl": "https://www.landed.jobs/jobs/59779ae7-425d-4f2c-b142-c4e22b8ca6fe?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A59779ae7-425d-4f2c-b142-c4e22b8ca6fe",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "director",
+    "skills": [
+      "AI agents",
+      "Salesforce"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
     ]
   },
   {
@@ -123,40 +694,6 @@
     ]
   },
   {
-    "dedupeKey": "job:9e7843f7-df16-4faa-9309-7580a0da669c",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "GTM Enablement Program Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/9e7843f7-df16-4faa-9309-7580a0da669c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9e7843f7-df16-4faa-9309-7580a0da669c",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [
-      "instructional design",
-      "learning experience design",
-      "eLearning development",
-      "microlearning",
-      "multimedia instructional content",
-      "instructor-led training",
-      "virtual instructor-led training",
-      "blended learning programs",
-      "presentation design",
-      "video production"
-    ],
-    "posted": "2026-12-14T15:54:46.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:b44ab9f0-6fd2-4916-a73e-921e6396edae",
     "companyId": "company_2a0d876abcc98586feeb61e45e55013e",
     "company": "Eight Sleep",
@@ -231,7 +768,7 @@
     "companyId": "company_f9ba2fb791e80b4c4dbe7c06f844338b",
     "company": "Superhuman",
     "companyDomain": "superhuman.com",
-    "role": "Senior Product Designer",
+    "role": "Senior Product Designer - Enterprise",
     "applyUrl": "https://www.landed.jobs/jobs/f13a00f2-f4a7-4c38-860e-de73ba7b78fd?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af13a00f2-f4a7-4c38-860e-de73ba7b78fd",
     "location": "San Francisco, CA",
     "locations": [
@@ -271,6 +808,32 @@
     "companyBadges": [
       "TrueUp FinTech 50",
       "$5.2B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:9985ebfd-a8d9-42a2-8c09-c3b9f5f0e25b",
+    "companyId": "company_6268792d1010ee198befb473acab3907",
+    "company": "Salesforce",
+    "companyDomain": "salesforce.com",
+    "role": "Experience Design Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/9985ebfd-a8d9-42a2-8c09-c3b9f5f0e25b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9985ebfd-a8d9-42a2-8c09-c3b9f5f0e25b",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "principal",
+    "skills": [
+      "go",
+      "Salesforce"
+    ],
+    "posted": "2026-12-11T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$151B valuation"
     ]
   },
   {
@@ -536,6 +1099,55 @@
     ]
   },
   {
+    "dedupeKey": "job:d9a03066-ce6c-46e1-bd01-a4d24e5bd8b0",
+    "companyId": "company_cc1e1169ed725dd9adb0f0065bdc8d28",
+    "company": "Robinhood",
+    "companyDomain": "robinhood.com",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/d9a03066-ce6c-46e1-bd01-a4d24e5bd8b0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad9a03066-ce6c-46e1-bd01-a4d24e5bd8b0",
+    "location": "Menlo Park, CA",
+    "locations": [
+      "Menlo Park, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-09T19:07:43.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$78B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:91fb8a17-0832-4dbf-8399-f1dce8de1389",
+    "companyId": "company_cc1e1169ed725dd9adb0f0065bdc8d28",
+    "company": "Robinhood",
+    "companyDomain": "robinhood.com",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/91fb8a17-0832-4dbf-8399-f1dce8de1389?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A91fb8a17-0832-4dbf-8399-f1dce8de1389",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "spark",
+      "product strategy"
+    ],
+    "posted": "2026-12-09T19:05:55.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$78B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:fa36fb91-c7fc-4181-9312-55f5c27100d6",
     "companyId": "company_0ce18f5affe7cd53732efb5ba387578a",
     "company": "Amplitude",
@@ -558,6 +1170,32 @@
     "companyBadges": [
       "YC W12",
       "$1.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:570d734c-a557-4edf-a995-75480bc02f4d",
+    "companyId": "company_cc1e1169ed725dd9adb0f0065bdc8d28",
+    "company": "Robinhood",
+    "companyDomain": "robinhood.com",
+    "role": "Associate Product Design",
+    "applyUrl": "https://www.landed.jobs/jobs/570d734c-a557-4edf-a995-75480bc02f4d?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A570d734c-a557-4edf-a995-75480bc02f4d",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [
+      "spark",
+      "usability testing"
+    ],
+    "posted": "2026-12-09T18:12:04.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp FinTech 50",
+      "$78B valuation"
     ]
   },
   {
@@ -835,200 +1473,26 @@
     ]
   },
   {
-    "dedupeKey": "job:e8c79bdd-de66-4d17-bb9a-6c1b16dcdcae",
-    "companyId": "company_bbe593a37fcb05d66a0a07ea078a3e15",
-    "company": "Dropbox",
-    "companyDomain": "dropbox.com",
-    "role": "Director of Product Design",
-    "applyUrl": "https://www.landed.jobs/jobs/e8c79bdd-de66-4d17-bb9a-6c1b16dcdcae?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae8c79bdd-de66-4d17-bb9a-6c1b16dcdcae",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-08T01:32:22.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$7.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f8cb006d-5b3d-49ff-95db-6e0c59c57f43",
-    "companyId": "company_bbe593a37fcb05d66a0a07ea078a3e15",
-    "company": "Dropbox",
-    "companyDomain": "dropbox.com",
-    "role": "Director of Product Design",
-    "applyUrl": "https://www.landed.jobs/jobs/f8cb006d-5b3d-49ff-95db-6e0c59c57f43?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af8cb006d-5b3d-49ff-95db-6e0c59c57f43",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-08T01:32:20.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$7.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:352b4698-7dc4-4a95-bec9-792f2c8dc6af",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Principal Design Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/352b4698-7dc4-4a95-bec9-792f2c8dc6af?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A352b4698-7dc4-4a95-bec9-792f2c8dc6af",
+    "dedupeKey": "job:9d5d0a39-c129-4af0-91c0-a6487f412368",
+    "companyId": "company_921c5c28c03deaa1a10a2a7084456a42",
+    "company": "Crusoe",
+    "companyDomain": "crusoe.ai",
+    "role": "Digital Design Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/9d5d0a39-c129-4af0-91c0-a6487f412368?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9d5d0a39-c129-4af0-91c0-a6487f412368",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "design_research",
-    "level": "principal",
-    "skills": [
-      "go",
-      "Salesforce"
-    ],
-    "posted": "2026-12-08T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9985ebfd-a8d9-42a2-8c09-c3b9f5f0e25b",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Experience Design Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/9985ebfd-a8d9-42a2-8c09-c3b9f5f0e25b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9985ebfd-a8d9-42a2-8c09-c3b9f5f0e25b",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "principal",
-    "skills": [
-      "go",
-      "Salesforce"
-    ],
-    "posted": "2026-12-08T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e3cfc88c-d6b9-4922-b3b7-d5dd97c72e88",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Principal Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/e3cfc88c-d6b9-4922-b3b7-d5dd97c72e88?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae3cfc88c-d6b9-4922-b3b7-d5dd97c72e88",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "principal",
-    "skills": [
-      "go",
-      "Salesforce"
-    ],
-    "posted": "2026-12-08T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f4cbe7eb-db95-4ce6-a108-865c47456506",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Event Design Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/f4cbe7eb-db95-4ce6-a108-865c47456506?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af4cbe7eb-db95-4ce6-a108-865c47456506",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
+    "level": "intern",
     "skills": [],
-    "posted": "2026-12-07T23:33:39.535Z",
+    "posted": "2026-12-07T21:50:38.615Z",
     "companyTier": "A",
     "companyBadges": [
       "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f399d65a-25d2-4cdc-8808-c08b6fa09906",
-    "companyId": "company_bbe593a37fcb05d66a0a07ea078a3e15",
-    "company": "Dropbox",
-    "companyDomain": "dropbox.com",
-    "role": "Staff Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/f399d65a-25d2-4cdc-8808-c08b6fa09906?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af399d65a-25d2-4cdc-8808-c08b6fa09906",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-07T23:18:45.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$7.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9b91acd9-1f97-425f-8c4b-2363bb78b79e",
-    "companyId": "company_bbe593a37fcb05d66a0a07ea078a3e15",
-    "company": "Dropbox",
-    "companyDomain": "dropbox.com",
-    "role": "Staff Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/9b91acd9-1f97-425f-8c4b-2363bb78b79e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9b91acd9-1f97-425f-8c4b-2363bb78b79e",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-07T23:18:42.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$7.3B valuation"
+      "$13B valuation"
     ]
   },
   {
@@ -1207,6 +1671,32 @@
     ]
   },
   {
+    "dedupeKey": "job:eb92ac85-cda0-486b-a1ed-b57fb6e2e3f4",
+    "companyId": "company_cdc2c0c2fd8c89c41b6c0e75b18adb0e",
+    "company": "Twilio",
+    "companyDomain": "twilio.com",
+    "role": "Principal Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/eb92ac85-cda0-486b-a1ed-b57fb6e2e3f4?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aeb92ac85-cda0-486b-a1ed-b57fb6e2e3f4",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "principal",
+    "skills": [
+      "go",
+      "product strategy"
+    ],
+    "posted": "2026-12-04T21:39:33.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$29.9B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:ac7a6f4a-1680-410f-80d3-41c1f6fa1e43",
     "companyId": "company_020149764b08b9d332764720f38b565b",
     "company": "Genius AI",
@@ -1310,29 +1800,6 @@
     ]
   },
   {
-    "dedupeKey": "job:9d5d0a39-c129-4af0-91c0-a6487f412368",
-    "companyId": "company_921c5c28c03deaa1a10a2a7084456a42",
-    "company": "Crusoe",
-    "companyDomain": "crusoe.ai",
-    "role": "Digital Design Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/9d5d0a39-c129-4af0-91c0-a6487f412368?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9d5d0a39-c129-4af0-91c0-a6487f412368",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-04T00:13:27.270Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$13B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:11e31072-b2b5-4b20-9452-d06827198c0e",
     "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
     "company": "CrowdStrike",
@@ -1355,33 +1822,6 @@
     "companyBadges": [
       "TrueUp Cloud Infra 50",
       "$194B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a53c97db-565d-473f-a3ce-528c80aa6c7e",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Sr. Director, Research Systems & Operations",
-    "applyUrl": "https://www.landed.jobs/jobs/a53c97db-565d-473f-a3ce-528c80aa6c7e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa53c97db-565d-473f-a3ce-528c80aa6c7e",
-    "location": "San Francisco, CA · Bellevue, WA",
-    "locations": [
-      "San Francisco, CA",
-      "Bellevue, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "director",
-    "skills": [
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
     ]
   },
   {
@@ -1483,31 +1923,6 @@
     ]
   },
   {
-    "dedupeKey": "job:4bcb3db0-611d-44ff-9d12-1cf0a1d70c4c",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Creative Prototyper, Business Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/4bcb3db0-611d-44ff-9d12-1cf0a1d70c4c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A4bcb3db0-611d-44ff-9d12-1cf0a1d70c4c",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "go"
-    ],
-    "posted": "2026-12-03T15:48:45.156Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:e1949b11-c3b6-4dff-ae45-ade5623fc1d3",
     "companyId": "company_40236fcdd01d598493e44bb7dc8a46c2",
     "company": "Faire",
@@ -1599,33 +2014,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$11B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:04a1c35c-fc68-47f8-91a4-5bc6b876ecdf",
-    "companyId": "company_bbe593a37fcb05d66a0a07ea078a3e15",
-    "company": "Dropbox",
-    "companyDomain": "dropbox.com",
-    "role": "Research Operations Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/04a1c35c-fc68-47f8-91a4-5bc6b876ecdf?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A04a1c35c-fc68-47f8-91a4-5bc6b876ecdf",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "go",
-      "SQL"
-    ],
-    "posted": "2026-12-03T00:36:43.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$7.3B valuation"
     ]
   },
   {
@@ -2357,281 +2745,279 @@
     ]
   },
   {
-    "dedupeKey": "job:b902fa6e-5ffe-47f3-9cae-a590638cbcf4",
-    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
-    "company": "Tailscale",
-    "companyDomain": "tailscale.com",
-    "role": "Product Designer, Docs & Learning",
-    "applyUrl": "https://www.landed.jobs/jobs/b902fa6e-5ffe-47f3-9cae-a590638cbcf4?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab902fa6e-5ffe-47f3-9cae-a590638cbcf4",
-    "location": "🌐 Remote (Canada, US)",
+    "dedupeKey": "job:65bca21d-4aae-4de5-a5a1-5489d6cf9977",
+    "companyId": "company_94d6dd15585f19f9eb79c107013517e6",
+    "company": "Hebbia",
+    "companyDomain": "hebbia.com",
+    "role": "Senior Brand Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/65bca21d-4aae-4de5-a5a1-5489d6cf9977?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A65bca21d-4aae-4de5-a5a1-5489d6cf9977",
+    "location": "New York City, NY",
     "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T21:40:44.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c728a9a5-5021-4604-b187-a92c01c84aa3",
-    "companyId": "company_703f988973ae0a4f30ff0f32a1c066eb",
-    "company": "Fanatics",
-    "companyDomain": "fanatics.com",
-    "role": "Senior UI/UX Designer, Topps Digital",
-    "applyUrl": "https://www.landed.jobs/jobs/c728a9a5-5021-4604-b187-a92c01c84aa3?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ac728a9a5-5021-4604-b187-a92c01c84aa3",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Los Angeles, CA",
       "New York City, NY"
     ],
-    "remote": "remote",
-    "region": "remote",
+    "remote": "",
+    "region": "us",
     "family": "design_research",
     "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T21:01:09.000Z",
-    "companyTier": "A",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-16T20:11:30.737Z",
+    "companyTier": "B",
     "companyBadges": [
-      "$31B valuation",
-      "Late stage"
+      "$700M valuation",
+      "Series B"
     ]
   },
   {
-    "dedupeKey": "job:b438d8a5-4867-4b7c-872e-68b1383bf420",
-    "companyId": "company_97d552c5beaff5b5e0733ff3e713ad68",
-    "company": "Ironclad",
-    "companyDomain": "ironcladapp.com",
-    "role": "Junior Production Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/b438d8a5-4867-4b7c-872e-68b1383bf420?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab438d8a5-4867-4b7c-872e-68b1383bf420",
+    "dedupeKey": "job:6f50d962-65bf-40ee-956f-27ce05c41308",
+    "companyId": "company_8d7cdc071c691a74083998fa72f8d739",
+    "company": "Ivo Inc.",
+    "companyDomain": "ivo.ai",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/6f50d962-65bf-40ee-956f-27ce05c41308?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A6f50d962-65bf-40ee-956f-27ce05c41308",
     "location": "San Francisco, CA",
     "locations": [
       "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "go"
+    ],
+    "posted": "2026-12-16T18:24:06.507Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$360M valuation",
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:49f6a914-ec8f-4b5f-b618-72ffd9dd58eb",
+    "companyId": "company_e96861c5e5152ede64618a0e277d9c81",
+    "company": "Charles Schwab",
+    "companyDomain": "schwab.com",
+    "role": "Sr. Manager, User Experience Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/49f6a914-ec8f-4b5f-b618-72ffd9dd58eb?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A49f6a914-ec8f-4b5f-b618-72ffd9dd58eb",
+    "location": "Westlake, TX",
+    "locations": [
+      "Westlake, TX"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "usability testing"
+    ],
+    "posted": "2026-12-16T05:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:0646c9e9-22f4-4ccf-800d-59e832690fd5",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Sr Staff Experience Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/0646c9e9-22f4-4ccf-800d-59e832690fd5?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A0646c9e9-22f4-4ccf-800d-59e832690fd5",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "design_research",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-11-20T20:58:32.031Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S15",
-      "$3.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:8daaafb1-6bc2-44b1-9a17-f818d6bde903",
-    "companyId": "company_a253c31e28189e3fa3da8d528c419a13",
-    "company": "Aven",
-    "companyDomain": "aven.com",
-    "role": "Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/8daaafb1-6bc2-44b1-9a17-f818d6bde903?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A8daaafb1-6bc2-44b1-9a17-f818d6bde903",
-    "location": "Campbell, CA",
-    "locations": [
-      "Campbell, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "react",
-      "Figma",
-      "Go"
-    ],
-    "posted": "2026-11-20T20:22:53.767Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp FinTech 50",
-      "$2.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:98c2b42c-0fb8-4f50-8a0d-0ebfa5ee1e14",
-    "companyId": "company_3e6e700fce31d895dcc1f80739f15653",
-    "company": "Baseten",
-    "companyDomain": "baseten.co",
-    "role": "Design Engineer (Brand Team)",
-    "applyUrl": "https://www.landed.jobs/jobs/98c2b42c-0fb8-4f50-8a0d-0ebfa5ee1e14?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A98c2b42c-0fb8-4f50-8a0d-0ebfa5ee1e14",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "",
-    "skills": [
-      "React",
-      "Next.js",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "TypeScript",
-      "Figma",
-      "Three.js",
-      "React Three Fiber",
-      "WebGL",
-      "DatoCMS"
-    ],
-    "posted": "2026-11-20T18:37:39.482Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$13B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ff697f57-6c5d-4700-878d-6e6bd5601a94",
-    "companyId": "company_265a491e233ee65d333560b30bd3239f",
-    "company": "Astranis Space Technologies",
-    "companyDomain": "astranis.com",
-    "role": "Senior Brand Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/ff697f57-6c5d-4700-878d-6e6bd5601a94?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aff697f57-6c5d-4700-878d-6e6bd5601a94",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "Figma"
-    ],
-    "posted": "2026-11-20T17:37:13.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC W16",
-      "$3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:d31c428a-3a27-4deb-97e7-4a2481aba6d7",
-    "companyId": "company_08a07ef1a38da36f3dd7ae9ba6b2e71c",
-    "company": "Temporal Technologies",
-    "companyDomain": "temporal.io",
-    "role": "AI-Native Staff Product Designer, AI + Compute",
-    "applyUrl": "https://www.landed.jobs/jobs/d31c428a-3a27-4deb-97e7-4a2481aba6d7?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad31c428a-3a27-4deb-97e7-4a2481aba6d7",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
-      "Seattle, WA",
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
     "level": "staff",
-    "skills": [
-      "AI agents",
-      "Figma"
-    ],
-    "posted": "2026-11-20T16:28:11.992Z",
-    "companyTier": "A",
+    "skills": [],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "$12.6B valuation",
-      "Series D"
+      "$99.5B valuation",
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:c65df860-43d4-49e3-9d1d-9d9e944b9f2b",
-    "companyId": "company_82bcf9f7dd53988a1cd71b62cbafa06f",
-    "company": "ClickHouse",
-    "companyDomain": "clickhouse.com",
-    "role": "Langfuse - Senior Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/c65df860-43d4-49e3-9d1d-9d9e944b9f2b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ac65df860-43d4-49e3-9d1d-9d9e944b9f2b",
-    "location": "🌐 Remote (Germany, Poland, Portugal +7)",
+    "dedupeKey": "job:2c96f598-73e4-4a0a-9ad6-7d73bb643c9b",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Director, Experience Design",
+    "applyUrl": "https://www.landed.jobs/jobs/2c96f598-73e4-4a0a-9ad6-7d73bb643c9b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A2c96f598-73e4-4a0a-9ad6-7d73bb643c9b",
+    "location": "New York City, NY +2",
     "locations": [
-      "Germany",
-      "Poland",
-      "Portugal",
-      "France",
-      "UK",
-      "Spain",
-      "Italy",
-      "Switzerland"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "go"
-    ],
-    "posted": "2026-11-20T14:38:33.614Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$15B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:8b3b7c92-21f0-4c9a-a7be-98cdf235a0f3",
-    "companyId": "company_ed943827bda19394026a9e593333b71b",
-    "company": "Nubank",
-    "companyDomain": "nubank.com.br",
-    "role": "Head of Design, Global App Platforms",
-    "applyUrl": "https://www.landed.jobs/jobs/8b3b7c92-21f0-4c9a-a7be-98cdf235a0f3?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A8b3b7c92-21f0-4c9a-a7be-98cdf235a0f3",
-    "location": "Palo Alto, CA +3",
-    "locations": [
-      "Palo Alto, CA",
-      "Toronto, Canada",
-      "Virginia, South Africa",
-      "Miami, FL"
+      "New York City, NY",
+      "Chicago, IL",
+      "Austin, TX"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "design_research",
     "level": "director",
     "skills": [],
-    "posted": "2026-11-20T04:55:55.259Z",
-    "companyTier": "A",
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$69.2B valuation"
+      "$99.5B valuation",
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:63b2402b-d47f-4b46-9636-8c0b2de7bb5a",
-    "companyId": "company_f3ac1dcdf59a10a205d7f6ab1ec41254",
-    "company": "SpaceX",
-    "companyDomain": "spacex.com",
-    "role": "Manager, Graphic Design",
-    "applyUrl": "https://www.landed.jobs/jobs/63b2402b-d47f-4b46-9636-8c0b2de7bb5a?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A63b2402b-d47f-4b46-9636-8c0b2de7bb5a",
-    "location": "Hawthorne, CA",
+    "dedupeKey": "job:a887ed08-11ea-4473-9657-4389a19533bd",
+    "companyId": "company_2f3e0997c265919ad95632f77dc9d8ec",
+    "company": "Workiva",
+    "companyDomain": "workiva.com",
+    "role": "Director of Product Design",
+    "applyUrl": "https://www.landed.jobs/jobs/a887ed08-11ea-4473-9657-4389a19533bd?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa887ed08-11ea-4473-9657-4389a19533bd",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "Hawthorne, CA"
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "director",
+    "skills": [
+      "LLMs",
+      "Agentic workflows"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$3.4B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:e5fece02-7969-451a-a62f-0cedf4d68c03",
+    "companyId": "company_d7b824f4372bb3451701af40e8055d08",
+    "company": "Thomson Reuters",
+    "companyDomain": "thomsonreuters.com",
+    "role": "Senior UX Researcher",
+    "applyUrl": "https://www.landed.jobs/jobs/e5fece02-7969-451a-a62f-0cedf4d68c03?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae5fece02-7969-451a-a62f-0cedf4d68c03",
+    "location": "Frisco, TX +4",
+    "locations": [
+      "Frisco, TX",
+      "New York City, NY",
+      "Toronto, Canada",
+      "Ann Arbor, MI",
+      "Eagan, MN"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "product strategy",
+      "usability testing"
+    ],
+    "posted": "2026-12-16T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:439301dd-4aa7-44c4-90d7-058cdf575b82",
+    "companyId": "company_877d5659da760861ec7a1705586759cc",
+    "company": "Calendly",
+    "companyDomain": "calendly.com",
+    "role": "Staff Product Researcher, Strategy & Insights",
+    "applyUrl": "https://www.landed.jobs/jobs/439301dd-4aa7-44c4-90d7-058cdf575b82?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A439301dd-4aa7-44c4-90d7-058cdf575b82",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "staff",
+    "skills": [],
+    "posted": "2026-12-15T22:18:22.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "TrueUp Remote 200",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:76fab39b-3cd3-4b88-ae6d-15823f99de79",
+    "companyId": "company_1602175679fde8ffc08d94936224d391",
+    "company": "Academy Sports + Outdoors",
+    "companyDomain": "academy.com",
+    "role": "Sr Manager Web Design",
+    "applyUrl": "https://www.landed.jobs/jobs/76fab39b-3cd3-4b88-ae6d-15823f99de79?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A76fab39b-3cd3-4b88-ae6d-15823f99de79",
+    "location": "Katy, TX",
+    "locations": [
+      "Katy, TX"
     ],
     "remote": "",
     "region": "us",
     "family": "design_research",
     "level": "senior",
     "skills": [],
-    "posted": "2026-11-19T20:26:20.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hardware 50",
-      "$1.4T valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:500b0451-b6ac-4770-8cf8-00a8d4d90778",
-    "companyId": "company_2688e000e0491926ab2750639c7aebf9",
-    "company": "Datadog",
-    "companyDomain": "datadoghq.com",
-    "role": "Art Director - Brand",
-    "applyUrl": "https://www.landed.jobs/jobs/500b0451-b6ac-4770-8cf8-00a8d4d90778?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A500b0451-b6ac-4770-8cf8-00a8d4d90778",
+    "dedupeKey": "job:817c2882-6ae9-4f59-9eac-6b379826d04d",
+    "companyId": "company_d8aebc0a9913f5e085ee3299265b315c",
+    "company": "Adobe",
+    "companyDomain": "adobe.com",
+    "role": "2027 University Graduate - Associate Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/817c2882-6ae9-4f59-9eac-6b379826d04d?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A817c2882-6ae9-4f59-9eac-6b379826d04d",
+    "location": "San Francisco, CA",
+    "locations": [
+      "San Francisco, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:90bf3587-4424-4d7e-aa3f-1b336b1baedd",
+    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
+    "company": "Omnicom Group",
+    "companyDomain": "omc.com",
+    "role": "Senior Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/90bf3587-4424-4d7e-aa3f-1b336b1baedd?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A90bf3587-4424-4d7e-aa3f-1b336b1baedd",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9aae432e-eeab-49b0-b1fd-44691bf46506",
+    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
+    "company": "PayPal",
+    "companyDomain": "paypal.com",
+    "role": "Director, Experience Design",
+    "applyUrl": "https://www.landed.jobs/jobs/9aae432e-eeab-49b0-b1fd-44691bf46506?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9aae432e-eeab-49b0-b1fd-44691bf46506",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -2640,113 +3026,37 @@
     "region": "us",
     "family": "design_research",
     "level": "director",
-    "skills": [
-      "Figma",
-      "Datadog"
-    ],
-    "posted": "2026-11-19T18:31:40.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp SaaS 50",
-      "$95.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:9933ea03-4e04-4591-b109-ffe3e9b4db79",
-    "companyId": "company_442bc0d0ca5f7e9f637279c9afc0d79d",
-    "company": "Mural",
-    "companyDomain": "mural.co",
-    "role": "Product Design Manager, Growth and Engagement",
-    "applyUrl": "https://www.landed.jobs/jobs/9933ea03-4e04-4591-b109-ffe3e9b4db79?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9933ea03-4e04-4591-b109-ffe3e9b4db79",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "causal inference"
-    ],
-    "posted": "2026-11-19T18:28:26.461Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:620bbc18-340d-4ddb-a142-47ddb5c8655e",
-    "companyId": "company_bb438e1309fd5686c78f3282ad4de532",
-    "company": "OpenAI",
-    "companyDomain": "openai.com",
-    "role": "Product Designer, Advertiser Experiences",
-    "applyUrl": "https://www.landed.jobs/jobs/620bbc18-340d-4ddb-a142-47ddb5c8655e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A620bbc18-340d-4ddb-a142-47ddb5c8655e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "",
     "skills": [],
-    "posted": "2026-11-19T17:38:47.691Z",
-    "companyTier": "A",
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$852B valuation"
+      "$99.5B valuation",
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:fa875cdf-1da4-4192-ae81-df4604301bd9",
-    "companyId": "company_ff5ae2fb4ebddbaa9587bde5ffe3c443",
-    "company": "Coinbase",
-    "companyDomain": "coinbase.com",
-    "role": "Senior Product Creative Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/fa875cdf-1da4-4192-ae81-df4604301bd9?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afa875cdf-1da4-4192-ae81-df4604301bd9",
-    "location": "US",
+    "dedupeKey": "job:ae67a399-11d1-4005-8bdc-fc5010a3792a",
+    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
+    "company": "Expedia",
+    "companyDomain": "expediagroup.com",
+    "role": "Director, Product Design – Comms",
+    "applyUrl": "https://www.landed.jobs/jobs/ae67a399-11d1-4005-8bdc-fc5010a3792a?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aae67a399-11d1-4005-8bdc-fc5010a3792a",
+    "location": "Seattle, WA +2",
     "locations": [
-      "US"
+      "Seattle, WA",
+      "West Hollywood, CA",
+      "San Jose, CA"
     ],
-    "remote": "hybrid",
+    "remote": "",
     "region": "us",
     "family": "design_research",
-    "level": "senior",
+    "level": "director",
     "skills": [],
-    "posted": "2026-11-19T17:14:03.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Crypto 50",
-      "$38.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:76f0c27c-69a1-42ff-aa45-41292462ba9d",
-    "companyId": "company_682bc7133c8585ec87f978b6060a38c1",
-    "company": "Teleport",
-    "companyDomain": "goteleport.com",
-    "role": "Senior Web Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/76f0c27c-69a1-42ff-aa45-41292462ba9d?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A76f0c27c-69a1-42ff-aa45-41292462ba9d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "SEO",
-      "Figma"
-    ],
-    "posted": "2026-11-19T17:02:04.078Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$1.1B valuation"
+      "$35.4B valuation",
+      "Public"
     ]
   },
   {
@@ -2764,6 +3074,100 @@
     "region": "us",
     "family": "design_research",
     "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d4948e17-63d8-4ed8-867e-8d579a3377f4",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Graphic Designer, Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/d4948e17-63d8-4ed8-867e-8d579a3377f4?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad4948e17-63d8-4ed8-867e-8d579a3377f4",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "TS"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:df9c3198-2930-4720-868a-d52402474cd6",
+    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
+    "company": "Booz Allen Hamilton",
+    "companyDomain": "boozallen.com",
+    "role": "Experience Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/df9c3198-2930-4720-868a-d52402474cd6?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adf9c3198-2930-4720-868a-d52402474cd6",
+    "location": "Norfolk, VA",
+    "locations": [
+      "Norfolk, VA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Figma"
+    ],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:dfe7b3c1-d3f8-4952-98d6-d7104487b3c7",
+    "companyId": "company_67037bf0aa492bd826e82f670f46e6ba",
+    "company": "Nike",
+    "companyDomain": "nike.com",
+    "role": "Senior Designer, Energy Footwear & Apparel Graphic Design",
+    "applyUrl": "https://www.landed.jobs/jobs/dfe7b3c1-d3f8-4952-98d6-d7104487b3c7?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adfe7b3c1-d3f8-4952-98d6-d7104487b3c7",
+    "location": "Beaverton, OR",
+    "locations": [
+      "Beaverton, OR"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-15T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:ffbe7c0d-635b-4203-805f-d708e3cf4553",
+    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
+    "company": "Omnicom Group",
+    "companyDomain": "omc.com",
+    "role": "Design Director",
+    "applyUrl": "https://www.landed.jobs/jobs/ffbe7c0d-635b-4203-805f-d708e3cf4553?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Affbe7c0d-635b-4203-805f-d708e3cf4553",
+    "location": "New York City, NY",
+    "locations": [
+      "New York City, NY"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "director",
     "skills": [],
     "posted": "2026-12-15T00:00:00.000Z",
     "companyTier": "B",
@@ -2819,6 +3223,28 @@
     ]
   },
   {
+    "dedupeKey": "job:07254b3d-60d4-4259-bd7b-0c1bbecf5ad8",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Sr. Human Factors Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/07254b3d-60d4-4259-bd7b-0c1bbecf5ad8?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A07254b3d-60d4-4259-bd7b-0c1bbecf5ad8",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:087bfa5e-5759-4b0e-a1c9-b890675de2a7",
     "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
     "company": "PayPal",
@@ -2838,6 +3264,28 @@
     "companyTier": "B",
     "companyBadges": [
       "$99.5B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:280eca48-6180-434c-9548-0c6922299fc9",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Human Factors Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/280eca48-6180-434c-9548-0c6922299fc9?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A280eca48-6180-434c-9548-0c6922299fc9",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -2923,6 +3371,30 @@
     ]
   },
   {
+    "dedupeKey": "job:63a79b4e-2f51-4526-a812-e3b0cef5251e",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Sr. User Experience Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/63a79b4e-2f51-4526-a812-e3b0cef5251e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A63a79b4e-2f51-4526-a812-e3b0cef5251e",
+    "location": "Chicago, IL",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "usability testing"
+    ],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:761618a3-c51b-4ab3-976e-09f15a562145",
     "companyId": "company_455ee687bba04f8b3ad62686928252cd",
     "company": "Visa",
@@ -2943,30 +3415,6 @@
     "posted": "2026-12-14T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:7b560840-edda-499c-a48b-fcb21563f397",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Director, Experience Design",
-    "applyUrl": "https://www.landed.jobs/jobs/7b560840-edda-499c-a48b-fcb21563f397?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A7b560840-edda-499c-a48b-fcb21563f397",
-    "location": "New York City, NY · Austin, TX",
-    "locations": [
-      "New York City, NY",
-      "Austin, TX"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
       "Public"
     ]
   },
@@ -3021,44 +3469,15 @@
     ]
   },
   {
-    "dedupeKey": "job:d0522f88-88d1-4c64-be1c-aa46ed5ac9ad",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Staff Experience Researcher - Venmo Experience Measurement",
-    "applyUrl": "https://www.landed.jobs/jobs/d0522f88-88d1-4c64-be1c-aa46ed5ac9ad?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad0522f88-88d1-4c64-be1c-aa46ed5ac9ad",
-    "location": "New York City, NY",
+    "dedupeKey": "job:a1dae0a9-44e3-40c2-a1af-f0a48f1f40fd",
+    "companyId": "company_0d41c92e2a48b017251dd17874b55454",
+    "company": "Wolters Kluwer",
+    "companyDomain": "wolterskluwer.com",
+    "role": "Senior CX/UX Designer (Pharmacy Health & Technology) – Hybrid (WI-Madison) R0060878",
+    "applyUrl": "https://www.landed.jobs/jobs/a1dae0a9-44e3-40c2-a1af-f0a48f1f40fd?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa1dae0a9-44e3-40c2-a1af-f0a48f1f40fd",
+    "location": "US",
     "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "SQL",
-      "Tableau",
-      "Power BI"
-    ],
-    "posted": "2026-12-14T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$99.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:d8017ab2-a960-4e3a-a14c-9cf4b4453cab",
-    "companyId": "company_6b8510ec45e00d4e449f6fac0c6ec511",
-    "company": "PayPal",
-    "companyDomain": "paypal.com",
-    "role": "Design Program Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/d8017ab2-a960-4e3a-a14c-9cf4b4453cab?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad8017ab2-a960-4e3a-a14c-9cf4b4453cab",
-    "location": "Chicago, IL · Austin, TX",
-    "locations": [
-      "Chicago, IL",
-      "Austin, TX"
+      "US"
     ],
     "remote": "hybrid",
     "region": "us",
@@ -3068,7 +3487,7 @@
     "posted": "2026-12-14T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$99.5B valuation",
+      "$17.4B valuation",
       "Public"
     ]
   },
@@ -3093,6 +3512,31 @@
     "companyTier": "B",
     "companyBadges": [
       "$3.6B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:fc069008-773f-4b60-8c71-30d31b456016",
+    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
+    "company": "Omnicom Group",
+    "companyDomain": "omc.com",
+    "role": "Senior Consultant, Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/fc069008-773f-4b60-8c71-30d31b456016?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afc069008-773f-4b60-8c71-30d31b456016",
+    "location": "Addison, TX +3",
+    "locations": [
+      "Addison, TX",
+      "Denver, CO",
+      "Houston, TX",
+      "Chicago, IL"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-14T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -3376,30 +3820,6 @@
     "companyBadges": [
       "$2B valuation",
       "Series E"
-    ]
-  },
-  {
-    "dedupeKey": "job:49971cdf-29df-49d3-a70a-324cc4cc42ba",
-    "companyId": "company_455ee687bba04f8b3ad62686928252cd",
-    "company": "Visa",
-    "companyDomain": "visa.com",
-    "role": "Manager, Design",
-    "applyUrl": "https://www.landed.jobs/jobs/49971cdf-29df-49d3-a70a-324cc4cc42ba?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A49971cdf-29df-49d3-a70a-324cc4cc42ba",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "A/B testing"
-    ],
-    "posted": "2026-12-11T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -3752,32 +4172,6 @@
     ]
   },
   {
-    "dedupeKey": "job:a58acf68-8767-48b1-8f02-ed8015e203f8",
-    "companyId": "company_bbeb229124c4dbc32b5581f9d4fcff3e",
-    "company": "Guidewire",
-    "companyDomain": "guidewire.com",
-    "role": "DesignOps Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/a58acf68-8767-48b1-8f02-ed8015e203f8?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa58acf68-8767-48b1-8f02-ed8015e203f8",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "agentic workflows"
-    ],
-    "posted": "2026-12-10T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.7B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:1c1453a2-3f59-4b19-b5e7-f3b91834b84a",
     "companyId": "company_b7bcef415d636faaa48f66e4c6a800ea",
     "company": "Greenlight",
@@ -3848,6 +4242,41 @@
     "companyTier": "B",
     "companyBadges": [
       "$6.3B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:dab5c279-6381-4a8b-a4fa-9baebd988ec5",
+    "companyId": "company_75bfd51f25521a9f6db5e5e8b6b0fc4b",
+    "company": "BAE Systems",
+    "companyDomain": "baesystems.com",
+    "role": "Web Dev/Enhancement Specialist: Springfield, VA or St Louis, MO",
+    "applyUrl": "https://www.landed.jobs/jobs/dab5c279-6381-4a8b-a4fa-9baebd988ec5?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adab5c279-6381-4a8b-a4fa-9baebd988ec5",
+    "location": "Springfield, VA · St. Louis, MO",
+    "locations": [
+      "Springfield, VA",
+      "St. Louis, MO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "Angular",
+      "React",
+      "Vue.js",
+      "HTML-5",
+      "CSS",
+      "JavaScript",
+      "Adobe Illustrator",
+      "Adobe Photoshop",
+      "Adobe Dreamweaver",
+      "Git",
+      "SQL"
+    ],
+    "posted": "2026-12-09T10:04:01.320Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -4042,6 +4471,33 @@
     ]
   },
   {
+    "dedupeKey": "job:78f357ab-b357-405f-a46e-0ab9e5757d97",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Lead, User Intelligence Research Operations (Manager IC)",
+    "applyUrl": "https://www.landed.jobs/jobs/78f357ab-b357-405f-a46e-0ab9e5757d97?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A78f357ab-b357-405f-a46e-0ab9e5757d97",
+    "location": "New York City, NY +3",
+    "locations": [
+      "New York City, NY",
+      "McLean, VA",
+      "Richmond, VA",
+      "Plano, TX"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "AI agents"
+    ],
+    "posted": "2026-12-09T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:96f3589b-6d62-4a38-a6fe-a3d69ae8ce1a",
     "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
     "company": "Omnicom Group",
@@ -4076,28 +4532,6 @@
       "Atlanta, GA"
     ],
     "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-09T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c6423010-7c3a-4705-947f-bfb133f0b8c0",
-    "companyId": "company_67037bf0aa492bd826e82f670f46e6ba",
-    "company": "Nike",
-    "companyDomain": "nike.com",
-    "role": "Lead Designer, FBAT & Golf Footwear Materials Design, Global Jordan",
-    "applyUrl": "https://www.landed.jobs/jobs/c6423010-7c3a-4705-947f-bfb133f0b8c0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ac6423010-7c3a-4705-947f-bfb133f0b8c0",
-    "location": "Beaverton, OR",
-    "locations": [
-      "Beaverton, OR"
-    ],
-    "remote": "",
     "region": "us",
     "family": "design_research",
     "level": "senior",
@@ -4528,37 +4962,15 @@
     ]
   },
   {
-    "dedupeKey": "job:7ac0f254-0bd5-440c-9543-956208629f73",
-    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
-    "company": "Omnicom Group",
-    "companyDomain": "omc.com",
-    "role": "Senior Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/7ac0f254-0bd5-440c-9543-956208629f73?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A7ac0f254-0bd5-440c-9543-956208629f73",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-07T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e40e2078-9282-40b8-86c7-25b40ac07f8e",
-    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
-    "company": "Omnicom Group",
-    "companyDomain": "omc.com",
-    "role": "Senior Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/e40e2078-9282-40b8-86c7-25b40ac07f8e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae40e2078-9282-40b8-86c7-25b40ac07f8e",
+    "dedupeKey": "job:24d4922d-1576-4179-b0e0-9cb00a066e43",
+    "companyId": "company_0d97a44e579374045c03c74ab2a69a7a",
+    "company": "Global Payments",
+    "companyDomain": "globalpayments.com",
+    "role": "Senior UX Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/24d4922d-1576-4179-b0e0-9cb00a066e43?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A24d4922d-1576-4179-b0e0-9cb00a066e43",
     "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA"
+      "Charlotte, NC"
     ],
     "remote": "remote",
     "region": "remote",
@@ -4568,6 +4980,7 @@
     "posted": "2026-12-07T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "$23B valuation",
       "Public"
     ]
   },
@@ -4672,6 +5085,33 @@
     ]
   },
   {
+    "dedupeKey": "job:43d85a14-dbce-4466-bc31-8f15444281d0",
+    "companyId": "company_03866735a7929b513430a27473f5caa7",
+    "company": "Fiserv",
+    "companyDomain": "fiserv.com",
+    "role": "Applied Intelligence Product Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/43d85a14-dbce-4466-bc31-8f15444281d0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A43d85a14-dbce-4466-bc31-8f15444281d0",
+    "location": "Georgia · King of Prussia, PA",
+    "locations": [
+      "Georgia",
+      "King of Prussia, PA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "observability",
+      "AI agents"
+    ],
+    "posted": "2026-12-04T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:b2371c2e-9f5c-4cf2-9ebe-ee1eba432a58",
     "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
     "company": "Capital One",
@@ -4719,29 +5159,6 @@
     "skills": [
       "Figma"
     ],
-    "posted": "2026-12-04T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:f62b629d-b6bf-4c3e-aa4f-4a96197a9345",
-    "companyId": "company_80929f1f8ae945c803149bcea7ae6817",
-    "company": "Omnicom Group",
-    "companyDomain": "omc.com",
-    "role": "Graphic Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/f62b629d-b6bf-4c3e-aa4f-4a96197a9345?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Af62b629d-b6bf-4c3e-aa4f-4a96197a9345",
-    "location": "Syracuse, NY · Cincinnati, OH",
-    "locations": [
-      "Syracuse, NY",
-      "Cincinnati, OH"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "",
-    "skills": [],
     "posted": "2026-12-04T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
@@ -4819,29 +5236,6 @@
     "posted": "2026-12-03T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:ec3f1415-4419-459a-9168-af4e994f21cf",
-    "companyId": "company_1fb60306dfee429de8a4090c4d118342",
-    "company": "Expedia",
-    "companyDomain": "expediagroup.com",
-    "role": "Product Designer III - Supply & Payments",
-    "applyUrl": "https://www.landed.jobs/jobs/ec3f1415-4419-459a-9168-af4e994f21cf?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aec3f1415-4419-459a-9168-af4e994f21cf",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-03T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$35.4B valuation",
       "Public"
     ]
   },
@@ -4988,32 +5382,6 @@
     ]
   },
   {
-    "dedupeKey": "job:78f357ab-b357-405f-a46e-0ab9e5757d97",
-    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
-    "company": "Capital One",
-    "companyDomain": "capitalone.com",
-    "role": "Lead, User Intelligence Research Operations (Manager IC)",
-    "applyUrl": "https://www.landed.jobs/jobs/78f357ab-b357-405f-a46e-0ab9e5757d97?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A78f357ab-b357-405f-a46e-0ab9e5757d97",
-    "location": "New York City, NY +2",
-    "locations": [
-      "New York City, NY",
-      "McLean, VA",
-      "Richmond, VA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-02T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:e45152c9-df76-429d-8cb5-b4529e9a9c4f",
     "companyId": "company_8888a0e93999906ea208c9650b71aeed",
     "company": "Innovaccer",
@@ -5061,28 +5429,6 @@
     "companyBadges": [
       "$600M valuation",
       "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:8b93b221-38ab-440b-afff-81e2d5cfe0c2",
-    "companyId": "company_384be631a14540620bfbc6ae51882364",
-    "company": "Macy's",
-    "companyDomain": "macys.com",
-    "role": "Senior, Textile Designer Style & Co",
-    "applyUrl": "https://www.landed.jobs/jobs/8b93b221-38ab-440b-afff-81e2d5cfe0c2?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A8b93b221-38ab-440b-afff-81e2d5cfe0c2",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-01T21:15:15.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
     ]
   },
   {
@@ -5455,33 +5801,6 @@
     "companyTier": "B",
     "companyBadges": [
       "$9.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:43d85a14-dbce-4466-bc31-8f15444281d0",
-    "companyId": "company_03866735a7929b513430a27473f5caa7",
-    "company": "Fiserv",
-    "companyDomain": "fiserv.com",
-    "role": "Applied Intelligence Product Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/43d85a14-dbce-4466-bc31-8f15444281d0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A43d85a14-dbce-4466-bc31-8f15444281d0",
-    "location": "Georgia · King of Prussia, PA",
-    "locations": [
-      "Georgia",
-      "King of Prussia, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [
-      "observability",
-      "AI agents"
-    ],
-    "posted": "2026-11-30T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$28.8B valuation",
       "Public"
     ]
   },
@@ -5882,30 +6201,6 @@
     ]
   },
   {
-    "dedupeKey": "job:486db1b8-401e-42a4-a908-457dc0396247",
-    "companyId": "company_a71556100d3d534bbfd1de2dde6b610f",
-    "company": "United Airlines",
-    "companyDomain": "united.com",
-    "role": "Lead Designer - UX",
-    "applyUrl": "https://www.landed.jobs/jobs/486db1b8-401e-42a4-a908-457dc0396247?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A486db1b8-401e-42a4-a908-457dc0396247",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "usability testing"
-    ],
-    "posted": "2026-11-24T00:59:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:75814741-397f-420d-a003-702db40ab2f7",
     "companyId": "company_193d757da2b3350e203dd237deeb859f",
     "company": "Lucid Motors",
@@ -6272,467 +6567,32 @@
     ]
   },
   {
-    "dedupeKey": "job:db50cde9-5e51-4f7e-aaae-dd012c09713e",
-    "companyId": "company_9957a10a3381438cae32f699b9827b44",
-    "company": "SoFi",
-    "companyDomain": "sofi.com",
-    "role": "Staff Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/db50cde9-5e51-4f7e-aaae-dd012c09713e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adb50cde9-5e51-4f7e-aaae-dd012c09713e",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:c60060fc-36e5-49d0-b10c-789a9ef0d8f2",
+    "companyId": "company_115df1bbf548080825b78c5018915607",
+    "company": "Klick",
+    "companyDomain": "klick.com",
+    "role": "Group Art Supervisor",
+    "applyUrl": "https://www.landed.jobs/jobs/c60060fc-36e5-49d0-b10c-789a9ef0d8f2?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ac60060fc-36e5-49d0-b10c-789a9ef0d8f2",
+    "location": "Philadelphia, PA",
     "locations": [
-      "San Francisco, CA",
-      "Seattle, WA",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-11-20T21:16:38.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$21B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c2209de9-3367-482c-8864-9ed10cf064ba",
-    "companyId": "company_9b192260b5b6c2bcefeca834e488f720",
-    "company": "Oscar Health",
-    "companyDomain": "hioscar.com",
-    "role": "Senior User Experience Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/c2209de9-3367-482c-8864-9ed10cf064ba?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ac2209de9-3367-482c-8864-9ed10cf064ba",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T20:49:43.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$9.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:93b7168f-6542-4da1-83c4-1a91532c4af8",
-    "companyId": "company_203311887ecf7346617afa786c254c49",
-    "company": "Addepar",
-    "companyDomain": "addepar.com",
-    "role": "Staff Product Designer, Advisor Experience",
-    "applyUrl": "https://www.landed.jobs/jobs/93b7168f-6542-4da1-83c4-1a91532c4af8?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A93b7168f-6542-4da1-83c4-1a91532c4af8",
-    "location": "US · New York City, NY",
-    "locations": [
-      "US",
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "Figma"
-    ],
-    "posted": "2026-11-20T18:10:03.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.3B valuation",
-      "Series G"
-    ]
-  },
-  {
-    "dedupeKey": "job:6794ddb9-4cd2-4a78-b316-69febbdc9fe6",
-    "companyId": "company_10e3b0d05fdf90facbf943b783cb8264",
-    "company": "Fivetran",
-    "companyDomain": "fivetran.com",
-    "role": "Staff Web Designer (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/6794ddb9-4cd2-4a78-b316-69febbdc9fe6?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A6794ddb9-4cd2-4a78-b316-69febbdc9fe6",
-    "location": "Philadelphia, PA · Oakland, CA",
-    "locations": [
-      "Philadelphia, PA",
-      "Oakland, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "Figma"
-    ],
-    "posted": "2026-11-20T14:43:09.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:15df8bde-6877-4e10-a112-039675732025",
-    "companyId": "company_10e3b0d05fdf90facbf943b783cb8264",
-    "company": "Fivetran",
-    "companyDomain": "fivetran.com",
-    "role": "Staff Web Designer (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/15df8bde-6877-4e10-a112-039675732025?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A15df8bde-6877-4e10-a112-039675732025",
-    "location": "New York City, NY · Oakland, CA",
-    "locations": [
-      "New York City, NY",
-      "Oakland, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "Figma"
-    ],
-    "posted": "2026-11-20T14:43:07.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fca709e0-c445-4a8e-aedf-93e6966ca6a0",
-    "companyId": "company_10e3b0d05fdf90facbf943b783cb8264",
-    "company": "Fivetran",
-    "companyDomain": "fivetran.com",
-    "role": "Staff Web Designer (Hybrid)",
-    "applyUrl": "https://www.landed.jobs/jobs/fca709e0-c445-4a8e-aedf-93e6966ca6a0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afca709e0-c445-4a8e-aedf-93e6966ca6a0",
-    "location": "Austin, TX · Oakland, CA",
-    "locations": [
-      "Austin, TX",
-      "Oakland, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "Figma"
-    ],
-    "posted": "2026-11-20T14:43:05.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:e4332588-0639-4b8a-9df9-b65aa4705f7c",
-    "companyId": "company_4ccf2fd66701575f6f9741a05f00fc5a",
-    "company": "John Deere",
-    "companyDomain": "deere.com",
-    "role": "UX Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/e4332588-0639-4b8a-9df9-b65aa4705f7c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae4332588-0639-4b8a-9df9-b65aa4705f7c",
-    "location": "Chicago, IL · Moline, IL",
-    "locations": [
-      "Chicago, IL",
-      "Moline, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-20T13:59:48.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:24e86c39-c857-44f3-9e4d-6c49ebc80dad",
-    "companyId": "company_80ca3be7888c02329b03b84501cb830a",
-    "company": "Qualtrics",
-    "companyDomain": "qualtrics.com",
-    "role": "Analyst, Research Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/24e86c39-c857-44f3-9e4d-6c49ebc80dad?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A24e86c39-c857-44f3-9e4d-6c49ebc80dad",
-    "location": "Chicago, IL · Seattle, WA",
-    "locations": [
-      "Chicago, IL",
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-20T03:06:20.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:31821d00-cd91-4ce7-89b7-26567227e42a",
-    "companyId": "company_80ca3be7888c02329b03b84501cb830a",
-    "company": "Qualtrics",
-    "companyDomain": "qualtrics.com",
-    "role": "Analyst, Research Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/31821d00-cd91-4ce7-89b7-26567227e42a?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A31821d00-cd91-4ce7-89b7-26567227e42a",
-    "location": "Provo, UT · Seattle, WA",
-    "locations": [
-      "Provo, UT",
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-20T03:04:40.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:a36228ee-7f4d-4077-a43b-9022925420bb",
-    "companyId": "company_80ca3be7888c02329b03b84501cb830a",
-    "company": "Qualtrics",
-    "companyDomain": "qualtrics.com",
-    "role": "Analyst, Research Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/a36228ee-7f4d-4077-a43b-9022925420bb?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa36228ee-7f4d-4077-a43b-9022925420bb",
-    "location": "Seattle, WA",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-20T03:04:16.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$12.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1a805b3b-64df-47ff-818c-221a7e0031de",
-    "companyId": "company_03866735a7929b513430a27473f5caa7",
-    "company": "Fiserv",
-    "companyDomain": "fiserv.com",
-    "role": "Principal User Experience (UX) Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/1a805b3b-64df-47ff-818c-221a7e0031de?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A1a805b3b-64df-47ff-818c-221a7e0031de",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "principal",
-    "skills": [],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$28.8B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4c44908d-5c5a-48fa-b389-0d305f0f02c5",
-    "companyId": "company_afeaace04b48c29218ee873b4fecc677",
-    "company": "Booz Allen Hamilton",
-    "companyDomain": "boozallen.com",
-    "role": "UI/UX Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/4c44908d-5c5a-48fa-b389-0d305f0f02c5?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A4c44908d-5c5a-48fa-b389-0d305f0f02c5",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "product strategy",
-      "Typescript",
-      "JavaScript",
-      "Angular"
-    ],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:7d1ad13c-b5c7-419f-8990-7307901eaf9c",
-    "companyId": "company_9d6395a969ed7982ab099af599ba6adf",
-    "company": "Etsy",
-    "companyDomain": "etsy.com",
-    "role": "Senior Manager, Product Research",
-    "applyUrl": "https://www.landed.jobs/jobs/7d1ad13c-b5c7-419f-8990-7307901eaf9c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A7d1ad13c-b5c7-419f-8990-7307901eaf9c",
-    "location": "Brooklyn, NY",
-    "locations": [
-      "Brooklyn, NY"
+      "Philadelphia, PA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "design_research",
     "level": "senior",
     "skills": [],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$7.8B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-17T18:21:14.878Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:a68d5137-28a6-4302-bd8d-d7d129479082",
-    "companyId": "company_2f3e0997c265919ad95632f77dc9d8ec",
-    "company": "Workiva",
-    "companyDomain": "workiva.com",
-    "role": "Senior Staff Product Designer, Emerging Products & AI",
-    "applyUrl": "https://www.landed.jobs/jobs/a68d5137-28a6-4302-bd8d-d7d129479082?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa68d5137-28a6-4302-bd8d-d7d129479082",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "product strategy"
-    ],
-    "posted": "2026-11-20T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:3ca88e08-e315-424b-9447-c9a2575838c2",
-    "companyId": "company_2a812cf9ea20002b33d1d7ec3bb5b9e4",
-    "company": "Forterra",
-    "companyDomain": "forterra.com",
-    "role": "Industrial Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/3ca88e08-e315-424b-9447-c9a2575838c2?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3ca88e08-e315-424b-9447-c9a2575838c2",
-    "location": "Clarksburg, MD",
-    "locations": [
-      "Clarksburg, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-11-19T22:14:39.105Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$2B valuation",
-      "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:dc91eb54-53c7-41d6-b351-149d3ca9de22",
-    "companyId": "company_1091ba02c48c62a4445537c046c60470",
-    "company": "Raisin",
-    "companyDomain": "raisin.com",
-    "role": "Senior Growth Marketing Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/dc91eb54-53c7-41d6-b351-149d3ca9de22?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adc91eb54-53c7-41d6-b351-149d3ca9de22",
-    "location": "New York City, NY",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "Figma",
-      "Looker"
-    ],
-    "posted": "2026-11-19T16:35:06.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:320637cf-d450-46f1-b76d-6b03f0b11185",
-    "companyId": "company_7a0fbd7147b16205f4414ad6cc03e5b3",
-    "company": "Sigma",
-    "companyDomain": "sigmacomputing.com",
-    "role": "Product Design Graduate Intern (Summer 2027)",
-    "applyUrl": "https://www.landed.jobs/jobs/320637cf-d450-46f1-b76d-6b03f0b11185?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A320637cf-d450-46f1-b76d-6b03f0b11185",
-    "location": "San Francisco, CA",
-    "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-11-19T00:22:15.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$3B valuation",
-      "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:30aa228c-a8ad-4984-a6c5-9c3bcc0137d7",
-    "companyId": "company_d91d895a1410bab62944c6f4336ac218",
-    "company": "Snap",
-    "companyDomain": "snap.com",
-    "role": "Senior Product Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/30aa228c-a8ad-4984-a6c5-9c3bcc0137d7?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A30aa228c-a8ad-4984-a6c5-9c3bcc0137d7",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-11-19T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$7.9B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:086eea4a-0d41-48bc-91b3-e9211b5a738d",
-    "companyId": "company_3d6f66a8883e5bb7eb66cbbebed1f719",
-    "company": "Statusphere",
-    "companyDomain": "joinstatus.com",
-    "role": "Graphic Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/086eea4a-0d41-48bc-91b3-e9211b5a738d?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A086eea4a-0d41-48bc-91b3-e9211b5a738d",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Orlando, FL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-15T19:13:37.024Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:745f0eef-6909-4c77-822e-2a6a0dbb23b6",
+    "dedupeKey": "job:4daee33c-8373-4322-b7b4-823548809ffd",
     "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
     "company": "Ford",
     "companyDomain": "ford.com",
-    "role": "Senior Exterior Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/745f0eef-6909-4c77-822e-2a6a0dbb23b6?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A745f0eef-6909-4c77-822e-2a6a0dbb23b6",
+    "role": "Electronic Math Modeler-Class A Surfacing",
+    "applyUrl": "https://www.landed.jobs/jobs/4daee33c-8373-4322-b7b4-823548809ffd?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A4daee33c-8373-4322-b7b4-823548809ffd",
     "location": "Dearborn, MI",
     "locations": [
       "Dearborn, MI"
@@ -6742,17 +6602,60 @@
     "family": "design_research",
     "level": "senior",
     "skills": [],
-    "posted": "2026-12-15T16:33:26.000Z",
+    "posted": "2026-12-17T18:18:41.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:e04aa566-ac97-4830-81c6-b073b6ab921e",
+    "dedupeKey": "job:e3b376d7-af67-4ac5-b05c-c630aa9dbe9c",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/e3b376d7-af67-4ac5-b05c-c630aa9dbe9c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae3b376d7-af67-4ac5-b05c-c630aa9dbe9c",
+    "location": "Dearborn, MI",
+    "locations": [
+      "Dearborn, MI"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "",
+    "skills": [
+      "Figma",
+      "usability testing"
+    ],
+    "posted": "2026-12-17T18:03:12.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:98e6c835-0e01-4a85-b2b9-cf5725450613",
+    "companyId": "company_cd5cf260ca194db483cba58978b3083a",
+    "company": "RR Donnelley",
+    "companyDomain": "rrd.com",
+    "role": "Creative Supervisor/Sr Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/98e6c835-0e01-4a85-b2b9-cf5725450613?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A98e6c835-0e01-4a85-b2b9-cf5725450613",
+    "location": "Columbus, OH",
+    "locations": [
+      "Columbus, OH"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-17T17:06:45.389Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0e0521b2-502b-4d3e-af76-e82e7fb70f81",
     "companyId": "company_1ec3bf6454bd52ba1dfa6c72978816e9",
     "company": "Steampunk",
     "companyDomain": "steampunk.com",
-    "role": "Service Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/e04aa566-ac97-4830-81c6-b073b6ab921e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ae04aa566-ac97-4830-81c6-b073b6ab921e",
+    "role": "Senior Service Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/0e0521b2-502b-4d3e-af76-e82e7fb70f81?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A0e0521b2-502b-4d3e-af76-e82e7fb70f81",
     "location": "McLean, VA",
     "locations": [
       "McLean, VA"
@@ -6760,105 +6663,647 @@
     "remote": "",
     "region": "us",
     "family": "design_research",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-15T12:13:48.420Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:feed3e65-9c87-4ab5-b398-c64a394a67ad",
-    "companyId": "company_0356fd034dd1d4cd826c885b72a5ee21",
-    "company": "Travoom",
-    "companyDomain": "travoom.com",
-    "role": "UXUI senior mobile designers",
-    "applyUrl": "https://www.landed.jobs/jobs/feed3e65-9c87-4ab5-b398-c64a394a67ad?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afeed3e65-9c87-4ab5-b398-c64a394a67ad",
-    "location": "Austin, TX",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
     "level": "senior",
     "skills": [],
-    "posted": "2026-12-15T02:53:33.524Z",
+    "posted": "2026-12-17T07:26:38.904Z",
     "companyTier": "U",
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:552eaa03-66cc-41b9-b82f-df54851ef8e8",
-    "companyId": "company_9433931edb05ede1f3ab2db6d4f0f607",
-    "company": "Navi AI",
-    "companyDomain": "navi.com",
-    "role": "Mixed Methods Researcher",
-    "applyUrl": "https://www.landed.jobs/jobs/552eaa03-66cc-41b9-b82f-df54851ef8e8?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A552eaa03-66cc-41b9-b82f-df54851ef8e8",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:27281135-5388-481f-a553-ad2d2efe7521",
+    "companyId": "company_3745065f42438aab7fbb514e2b18b513",
+    "company": "Johnson Health Tech",
+    "companyDomain": "johnsonhealthtech.com",
+    "role": "UI Visual Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/27281135-5388-481f-a553-ad2d2efe7521?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A27281135-5388-481f-a553-ad2d2efe7521",
+    "location": "Cottage Grove, WI",
     "locations": [
-      "San Francisco, CA"
+      "Cottage Grove, WI"
     ],
     "remote": "",
     "region": "us",
     "family": "design_research",
     "level": "mid",
     "skills": [
-      "user interviews",
-      "Python",
-      "SQL"
+      "Figma",
+      "usability testing"
     ],
-    "posted": "2026-12-15T01:14:53.462Z",
+    "posted": "2026-12-17T03:53:40.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:7bc58cfa-5fbe-4895-9eb9-4882c992738d",
-    "companyId": "company_6ed75f4b362b4a6e27030f89295930fe",
-    "company": "GoFundMe",
-    "companyDomain": "gofundme.com",
-    "role": "Product Design Intern (2027)",
-    "applyUrl": "https://www.landed.jobs/jobs/7bc58cfa-5fbe-4895-9eb9-4882c992738d?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A7bc58cfa-5fbe-4895-9eb9-4882c992738d",
-    "location": "San Francisco, CA",
+    "dedupeKey": "job:dbab9625-6d70-4490-a3a8-49d1871a0b98",
+    "companyId": "company_699663faa290b0010a3a36fd9fd39279",
+    "company": "Databento",
+    "companyDomain": "databento.com",
+    "role": "Senior Brand Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/dbab9625-6d70-4490-a3a8-49d1871a0b98?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adbab9625-6d70-4490-a3a8-49d1871a0b98",
+    "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA"
+      "San Francisco, CA",
+      "New York City, NY",
+      "Salt Lake City, UT"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-17T00:18:48.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:a3170105-42f7-4123-aa03-31dff3ea10b8",
+    "companyId": "company_aeb8af52688f98370ec825425ebd7f69",
+    "company": "ZeroTier",
+    "companyDomain": "zerotier.com",
+    "role": "Marketing Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/a3170105-42f7-4123-aa03-31dff3ea10b8?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa3170105-42f7-4123-aa03-31dff3ea10b8",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Portland, OR"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-17T00:02:45.662Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:b234fdd0-6e22-47aa-80b4-5f7b5edaf665",
+    "companyId": "company_90c3920680e4f4b5496047c743065148",
+    "company": "BOS Innovations",
+    "companyDomain": "bosinnovations.com",
+    "role": "Graphic Design Intern (Part-time)",
+    "applyUrl": "https://www.landed.jobs/jobs/b234fdd0-6e22-47aa-80b4-5f7b5edaf665?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab234fdd0-6e22-47aa-80b4-5f7b5edaf665",
+    "location": "Lexington, KY",
+    "locations": [
+      "Lexington, KY"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:fb9c4727-acba-498d-a7c0-7fe1104ed5bc",
+    "companyId": "company_acc415ac5f4c1fc08ef7f6b6d0c96585",
+    "company": "Bass Pro Shops",
+    "companyDomain": "basspro.com",
+    "role": "Product Development Intern-Industrial Design",
+    "applyUrl": "https://www.landed.jobs/jobs/fb9c4727-acba-498d-a7c0-7fe1104ed5bc?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afb9c4727-acba-498d-a7c0-7fe1104ed5bc",
+    "location": "Springfield, MO",
+    "locations": [
+      "Springfield, MO"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "intern",
+    "skills": [],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:aee903f5-55eb-4af6-b2d8-3014f281aae3",
+    "companyId": "company_2aeaedb03a11b88217c9ba92cde2413f",
+    "company": "Evolver",
+    "companyDomain": "evolver.ai",
+    "role": "Product Designer (UX)",
+    "applyUrl": "https://www.landed.jobs/jobs/aee903f5-55eb-4af6-b2d8-3014f281aae3?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aaee903f5-55eb-4af6-b2d8-3014f281aae3",
+    "location": "Palo Alto, CA",
+    "locations": [
+      "Palo Alto, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "JavaScript",
+      "React",
+      "Vue",
+      "LLMs",
+      "prompting",
+      "AI agents",
+      "Figma"
+    ],
+    "posted": "2026-12-16T23:52:23.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:3cadd9e9-2300-4284-8e5e-9a08d54bdaf3",
+    "companyId": "company_61cc78377617f18452936c032731e55d",
+    "company": "Honeywell",
+    "companyDomain": "honeywell.com",
+    "role": "User Experience Design Intern (Bachelor's)",
+    "applyUrl": "https://www.landed.jobs/jobs/3cadd9e9-2300-4284-8e5e-9a08d54bdaf3?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3cadd9e9-2300-4284-8e5e-9a08d54bdaf3",
+    "location": "Atlanta, GA",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "intern",
+    "skills": [
+      "usability testing",
+      "Figma"
+    ],
+    "posted": "2026-12-16T22:33:02.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d2b77f7b-a8f9-444f-a772-1ff2701d3802",
+    "companyId": "company_a8171dc6a362b08147c09280d2b3f9a5",
+    "company": "Hudu",
+    "companyDomain": "hudu.com",
+    "role": "UI/UX Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/d2b77f7b-a8f9-444f-a772-1ff2701d3802?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad2b77f7b-a8f9-444f-a772-1ff2701d3802",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "usability testing",
+      "Figma"
+    ],
+    "posted": "2026-12-16T22:24:20.934Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series A"
+    ]
+  },
+  {
+    "dedupeKey": "job:012b8c9b-94c9-4c5d-874b-dc3711967c1f",
+    "companyId": "company_3442927b3ddc963c762786a9e5952939",
+    "company": "BGBx",
+    "companyDomain": "bgbx.com",
+    "role": "Senior Art Director",
+    "applyUrl": "https://www.landed.jobs/jobs/012b8c9b-94c9-4c5d-874b-dc3711967c1f?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A012b8c9b-94c9-4c5d-874b-dc3711967c1f",
+    "location": "Canada · US",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-16T22:13:28.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:62a4a31b-880d-4d98-82f4-e417809752ab",
+    "companyId": "company_de52fe79abf068fcb8e25bbd9a42546e",
+    "company": "August Health",
+    "companyDomain": "augusthealth.com",
+    "role": "Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/62a4a31b-880d-4d98-82f4-e417809752ab?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A62a4a31b-880d-4d98-82f4-e417809752ab",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Go",
+      "Figma"
+    ],
+    "posted": "2026-12-16T21:54:18.843Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series B"
+    ]
+  },
+  {
+    "dedupeKey": "job:9aac9aa2-3109-4ca1-b3b6-5d7d51d8a830",
+    "companyId": "company_dfe8f043873486ba6bd803c61a863c12",
+    "company": "STR",
+    "companyDomain": "str.us",
+    "role": "Principal Product Designer (TS/SCI required)",
+    "applyUrl": "https://www.landed.jobs/jobs/9aac9aa2-3109-4ca1-b3b6-5d7d51d8a830?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9aac9aa2-3109-4ca1-b3b6-5d7d51d8a830",
+    "location": "Arlington, VA · US",
+    "locations": [
+      "Arlington, VA",
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "principal",
+    "skills": [
+      "product discovery"
+    ],
+    "posted": "2026-12-16T21:43:11.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0e16c465-a230-40ee-ab46-e3f96871fc49",
+    "companyId": "company_dfe8f043873486ba6bd803c61a863c12",
+    "company": "STR",
+    "companyDomain": "str.us",
+    "role": "Principal Product Designer (TS/SCI required)",
+    "applyUrl": "https://www.landed.jobs/jobs/0e16c465-a230-40ee-ab46-e3f96871fc49?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A0e16c465-a230-40ee-ab46-e3f96871fc49",
+    "location": "San Diego, CA · US",
+    "locations": [
+      "San Diego, CA",
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "principal",
+    "skills": [
+      "product discovery"
+    ],
+    "posted": "2026-12-16T21:42:45.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5e38d718-b2d2-4021-ade5-d944a3feb720",
+    "companyId": "company_029d270466b57437fd378f43c7340c30",
+    "company": "SOSi",
+    "companyDomain": "sosi.com",
+    "role": "UI/UX Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/5e38d718-b2d2-4021-ade5-d944a3feb720?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A5e38d718-b2d2-4021-ade5-d944a3feb720",
+    "location": "Chantilly, VA",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-16T21:42:34.568Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1383cb26-2976-4936-b145-1178edbc80d0",
+    "companyId": "company_dfe8f043873486ba6bd803c61a863c12",
+    "company": "STR",
+    "companyDomain": "str.us",
+    "role": "Principal Product Designer (TS/SCI required)",
+    "applyUrl": "https://www.landed.jobs/jobs/1383cb26-2976-4936-b145-1178edbc80d0?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A1383cb26-2976-4936-b145-1178edbc80d0",
+    "location": "US",
+    "locations": [
+      "US"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "principal",
+    "skills": [
+      "product discovery"
+    ],
+    "posted": "2026-12-16T21:42:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9f1910c6-9f4c-44e3-a6d7-15a435356d1a",
+    "companyId": "company_53e271341859edb11968a03fc49315e3",
+    "company": "Terac",
+    "companyDomain": "terac.com",
+    "role": "LLM and Data Engineers: Interview on AI-Native Development",
+    "applyUrl": "https://www.landed.jobs/jobs/9f1910c6-9f4c-44e3-a6d7-15a435356d1a?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9f1910c6-9f4c-44e3-a6d7-15a435356d1a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-16T20:59:26.186Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:78cca433-a79a-4334-a3d1-ab5a0db7c836",
+    "companyId": "company_53e271341859edb11968a03fc49315e3",
+    "company": "Terac",
+    "companyDomain": "terac.com",
+    "role": "Business Owners and Finance Leaders: Survey on Payment Solutions",
+    "applyUrl": "https://www.landed.jobs/jobs/78cca433-a79a-4334-a3d1-ab5a0db7c836?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A78cca433-a79a-4334-a3d1-ab5a0db7c836",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "",
+    "skills": [
+      "payment processing"
+    ],
+    "posted": "2026-12-16T20:40:34.179Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:94deee71-9502-4fb5-9432-34596f289711",
+    "companyId": "company_2298ca4d7ffaa8dab968ebfc1472bd48",
+    "company": "Hudl",
+    "companyDomain": "hudl.com",
+    "role": "User Experience Design Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/94deee71-9502-4fb5-9432-34596f289711?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A94deee71-9502-4fb5-9432-34596f289711",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Lexington, KY",
+      "Lincoln, NE",
+      "Omaha, NE"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T20:22:10.000Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:eaa62b5b-4340-4ab0-b1c1-c1483b0af478",
+    "companyId": "company_ffb72dcb27243b1727aa4930558067c0",
+    "company": "Maricich Health",
+    "companyDomain": "maricich.com",
+    "role": "Graphic Design Marketing Intern",
+    "applyUrl": "https://www.landed.jobs/jobs/eaa62b5b-4340-4ab0-b1c1-c1483b0af478?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aeaa62b5b-4340-4ab0-b1c1-c1483b0af478",
+    "location": "Irvine, CA",
+    "locations": [
+      "Irvine, CA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "design_research",
     "level": "intern",
     "skills": [],
-    "posted": "2026-12-15T00:32:59.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "$600M valuation"
-    ]
+    "posted": "2026-12-16T19:03:00.884Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:931798a0-4161-487b-8529-57d2e9165a5b",
-    "companyId": "company_87b7842d8ec4407fa7cf22a138657e39",
-    "company": "Reach3 Insights",
-    "companyDomain": "reach3insights.com",
-    "role": "Research Consultant",
-    "applyUrl": "https://www.landed.jobs/jobs/931798a0-4161-487b-8529-57d2e9165a5b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A931798a0-4161-487b-8529-57d2e9165a5b",
-    "location": "Chicago, IL",
+    "dedupeKey": "job:3d58ce7b-df79-428f-8f90-6769e3aa9579",
+    "companyId": "company_b5dfb8c46dae30e4acf1d9f01269a343",
+    "company": "Crunchyroll",
+    "companyDomain": "crunchyroll.com",
+    "role": "Junior Graphic Designer, Crunchyroll Ecommerce",
+    "applyUrl": "https://www.landed.jobs/jobs/3d58ce7b-df79-428f-8f90-6769e3aa9579?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3d58ce7b-df79-428f-8f90-6769e3aa9579",
+    "location": "Los Angeles, CA",
     "locations": [
-      "Chicago, IL"
+      "Los Angeles, CA"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "entry",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-16T18:32:21.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9969c17d-178c-4361-81c7-bd1e3f687694",
+    "companyId": "company_efee23739c45f4030e1a096d2ac1d3d6",
+    "company": "Cricut",
+    "companyDomain": "cricut.com",
+    "role": "UX Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/9969c17d-178c-4361-81c7-bd1e3f687694?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A9969c17d-178c-4361-81c7-bd1e3f687694",
+    "location": "South Jordan, UT",
+    "locations": [
+      "South Jordan, UT"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [
+      "usability testing",
+      "Figma"
+    ],
+    "posted": "2026-12-16T18:32:02.712Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:55b7ed99-b6b6-4cde-bdca-72f6a40ce54e",
+    "companyId": "company_e4b8b677620ecb63535f98ed0dab3522",
+    "company": "City and County of San Francisco",
+    "companyDomain": "sf.gov",
+    "role": "Exempt to Permanent - Illustrator And Art Designer (5320) - Citywide (170244)",
+    "applyUrl": "https://www.landed.jobs/jobs/55b7ed99-b6b6-4cde-bdca-72f6a40ce54e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A55b7ed99-b6b6-4cde-bdca-72f6a40ce54e",
+    "location": "San Mateo, CA",
+    "locations": [
+      "San Mateo, CA"
     ],
     "remote": "hybrid",
     "region": "us",
     "family": "design_research",
     "level": "mid",
     "skills": [],
-    "posted": "2026-12-15T00:24:00.000Z",
+    "posted": "2026-12-16T16:54:46.507Z",
     "companyTier": "U",
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:8d46faa4-63be-4317-a1ef-33612821721b",
-    "companyId": "company_f0b1abc897c282fe27b1d0009ce0bb38",
-    "company": "Federal Reserve Bank of Richmond",
-    "companyDomain": "richmondfed.org",
-    "role": "2027 Summer Intern -Group Shared Services- Sophomore Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/8d46faa4-63be-4317-a1ef-33612821721b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A8d46faa4-63be-4317-a1ef-33612821721b",
+    "dedupeKey": "job:aaec0b9f-4bcd-4e32-9d71-897691b8fb4b",
+    "companyId": "company_949c3c51556e2c5478548340c7afe2ff",
+    "company": "Glydways",
+    "companyDomain": "glydways.com",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/aaec0b9f-4bcd-4e32-9d71-897691b8fb4b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aaaec0b9f-4bcd-4e32-9d71-897691b8fb4b",
+    "location": "San Francisco, CA · California, CA",
+    "locations": [
+      "San Francisco, CA",
+      "California, CA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T15:44:07.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "$700M valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:69cee9a6-c151-43ec-9db9-85e3ece8d00f",
+    "companyId": "company_cd5cf260ca194db483cba58978b3083a",
+    "company": "RR Donnelley",
+    "companyDomain": "rrd.com",
+    "role": "Packaging Structural Design Spec 2",
+    "applyUrl": "https://www.landed.jobs/jobs/69cee9a6-c151-43ec-9db9-85e3ece8d00f?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A69cee9a6-c151-43ec-9db9-85e3ece8d00f",
+    "location": "Cudahy, WI",
+    "locations": [
+      "Cudahy, WI"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-16T14:44:50.754Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:b010d1a4-32de-426e-a3a0-5cd91033ddf6",
+    "companyId": "company_b2e17fb4a5083ce2591661dac9ae34e3",
+    "company": "Landor",
+    "companyDomain": "landor.com",
+    "role": "Senior Motion Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/b010d1a4-32de-426e-a3a0-5cd91033ddf6?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ab010d1a4-32de-426e-a3a0-5cd91033ddf6",
+    "location": "Mumbai, India · Georgia",
+    "locations": [
+      "Mumbai, India",
+      "Georgia"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Figma"
+    ],
+    "posted": "2026-12-16T11:08:23.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:564ff0c3-d4a3-4c1a-a4e5-43dc2debec6e",
+    "companyId": "company_aec790d28b44b488900f101e00888d2d",
+    "company": "Interactive Brokers",
+    "companyDomain": "interactivebrokers.co.uk",
+    "role": "Senior UI / UX Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/564ff0c3-d4a3-4c1a-a4e5-43dc2debec6e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A564ff0c3-d4a3-4c1a-a4e5-43dc2debec6e",
+    "location": "Greenwich, CT",
+    "locations": [
+      "Greenwich, CT"
+    ],
+    "remote": "hybrid",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T11:00:00.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:802f55a5-02e8-4346-8e63-2330d20859fa",
+    "companyId": "company_12b14e934bc3d966fe1a689ac82fe1c7",
+    "company": "Independence Corrugated",
+    "companyDomain": "independencecorr.com",
+    "role": "Structural Designer, Cicero, IL",
+    "applyUrl": "https://www.landed.jobs/jobs/802f55a5-02e8-4346-8e63-2330d20859fa?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A802f55a5-02e8-4346-8e63-2330d20859fa",
+    "location": "Cicero, IL",
+    "locations": [
+      "Cicero, IL"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-16T06:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:6f254dec-f5f2-4040-af49-0fed25dae85e",
+    "companyId": "company_3fa7b1a2527b326a48851c9e70531b1c",
+    "company": "Riot Games",
+    "companyDomain": "riotgames.com",
+    "role": "Senior Game Designer, Competitive Systems - VALORANT",
+    "applyUrl": "https://www.landed.jobs/jobs/6f254dec-f5f2-4040-af49-0fed25dae85e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A6f254dec-f5f2-4040-af49-0fed25dae85e",
+    "location": "Los Angeles, CA · Mercer Island, WA",
+    "locations": [
+      "Los Angeles, CA",
+      "Mercer Island, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T01:53:39.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:1d7db02c-5250-4fba-868c-58d3762c044e",
+    "companyId": "company_3fa7b1a2527b326a48851c9e70531b1c",
+    "company": "Riot Games",
+    "companyDomain": "riotgames.com",
+    "role": "Senior Game Designer, Characters - VALORANT",
+    "applyUrl": "https://www.landed.jobs/jobs/1d7db02c-5250-4fba-868c-58d3762c044e?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A1d7db02c-5250-4fba-868c-58d3762c044e",
+    "location": "Los Angeles, CA · Mercer Island, WA",
+    "locations": [
+      "Los Angeles, CA",
+      "Mercer Island, WA"
+    ],
+    "remote": "",
+    "region": "us",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-16T01:51:41.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:5b29b084-6395-4a67-bd03-9e9e5307076b",
+    "companyId": "company_3d925314e6a3eff47c5ce842dd622faa",
+    "company": "Granted",
+    "companyDomain": "grantedhealth.com",
+    "role": "Design Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/5b29b084-6395-4a67-bd03-9e9e5307076b?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A5b29b084-6395-4a67-bd03-9e9e5307076b",
     "location": "New York City, NY",
     "locations": [
       "New York City, NY"
@@ -6866,452 +7311,14 @@
     "remote": "",
     "region": "us",
     "family": "design_research",
-    "level": "intern",
-    "skills": [
-      "LLM",
-      "prompt engineering",
-      "Python"
-    ],
-    "posted": "2026-12-15T00:00:00.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:799e767a-9fc1-42fe-98e8-6c3ded1a1f85",
-    "companyId": "company_a2b713cad5f0d4eae38c9722c7546beb",
-    "company": "Oscilar",
-    "companyDomain": "oscilar.com",
-    "role": "Staff Product Designer, AI Agents",
-    "applyUrl": "https://www.landed.jobs/jobs/799e767a-9fc1-42fe-98e8-6c3ded1a1f85?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A799e767a-9fc1-42fe-98e8-6c3ded1a1f85",
-    "location": "🌐 Remote (Brazil)",
-    "locations": [
-      "Brazil"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "AI Agents",
-      "LLM",
-      "Figma"
-    ],
-    "posted": "2026-12-14T23:04:07.844Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:01f7fb8f-b035-49a2-83c2-7a1c8e0dfc69",
-    "companyId": "company_aac3d134f36ada024ceaa0b835a0c3e6",
-    "company": "Blink UX",
-    "companyDomain": "blinkux.com",
-    "role": "Lead Content Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/01f7fb8f-b035-49a2-83c2-7a1c8e0dfc69?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A01f7fb8f-b035-49a2-83c2-7a1c8e0dfc69",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Bellevue, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "prompt engineering"
-    ],
-    "posted": "2026-12-14T22:24:11.324Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:726a155f-dac9-4f0d-80aa-ef3a31bb7740",
-    "companyId": "company_b5d7b9f0fc40115d01b8e1091ab63d93",
-    "company": "Real Chemistry",
-    "companyDomain": "realchemistry.com",
-    "role": "21GRAMS- Group Art Supervisor",
-    "applyUrl": "https://www.landed.jobs/jobs/726a155f-dac9-4f0d-80aa-ef3a31bb7740?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A726a155f-dac9-4f0d-80aa-ef3a31bb7740",
-    "location": "Carmel, IN +3",
-    "locations": [
-      "Carmel, IN",
-      "Chicago, IL",
-      "Lambertville, NJ",
-      "US"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
     "level": "",
-    "skills": [],
-    "posted": "2026-12-14T22:05:45.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:fd41c198-ea5c-4b33-8060-f1e5a85741a5",
-    "companyId": "company_0ce49fbf5775c35d5dfc3ec32c644949",
-    "company": "Goodway Group",
-    "companyDomain": "goodwaygroup.com",
-    "role": "Global Multi-Media Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/fd41c198-ea5c-4b33-8060-f1e5a85741a5?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afd41c198-ea5c-4b33-8060-f1e5a85741a5",
-    "location": "🌐 Remote (Brazil, Colombia, Mexico +2)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-14T21:32:36.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3f56a538-3e77-44b3-a722-e2f9964ac723",
-    "companyId": "company_c9033ae931d998c2232ee91d62042e36",
-    "company": "UNION",
-    "companyDomain": "union.tech",
-    "role": "UI/UX Product Design Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/3f56a538-3e77-44b3-a722-e2f9964ac723?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3f56a538-3e77-44b3-a722-e2f9964ac723",
-    "location": "Dallas, TX",
-    "locations": [
-      "Dallas, TX"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
     "skills": [
-      "usability testing"
+      "AI agents",
+      "go",
+      "React",
+      "React Native"
     ],
-    "posted": "2026-12-14T21:18:02.989Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:02764fba-37d0-4a2e-aa9b-d8c4fd51af60",
-    "companyId": "company_b2d955de6884c701e88c103722def1d6",
-    "company": "WPP PRODUCTION FRANCE",
-    "companyDomain": "hogarth.com",
-    "role": "GP Team Lead - Flex",
-    "applyUrl": "https://www.landed.jobs/jobs/02764fba-37d0-4a2e-aa9b-d8c4fd51af60?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A02764fba-37d0-4a2e-aa9b-d8c4fd51af60",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T21:03:10.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:c1daef7a-052b-4fde-a3d4-75b7e61b2096",
-    "companyId": "company_b2d955de6884c701e88c103722def1d6",
-    "company": "WPP PRODUCTION FRANCE",
-    "companyDomain": "hogarth.com",
-    "role": "Senior GP Artist - Flex",
-    "applyUrl": "https://www.landed.jobs/jobs/c1daef7a-052b-4fde-a3d4-75b7e61b2096?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ac1daef7a-052b-4fde-a3d4-75b7e61b2096",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T21:02:48.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3d9e285b-35ee-473a-8923-4d9d29ca449f",
-    "companyId": "company_b2d955de6884c701e88c103722def1d6",
-    "company": "WPP PRODUCTION FRANCE",
-    "companyDomain": "hogarth.com",
-    "role": "GP Artist - Flex",
-    "applyUrl": "https://www.landed.jobs/jobs/3d9e285b-35ee-473a-8923-4d9d29ca449f?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3d9e285b-35ee-473a-8923-4d9d29ca449f",
-    "location": "Sunnyvale, CA",
-    "locations": [
-      "Sunnyvale, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-14T21:01:58.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:eff159fc-4dd9-46d3-9b19-d065fab19bfe",
-    "companyId": "company_53e271341859edb11968a03fc49315e3",
-    "company": "Terac",
-    "companyDomain": "terac.com",
-    "role": "Data Professionals: Interview on Analytics Platforms and Workflows",
-    "applyUrl": "https://www.landed.jobs/jobs/eff159fc-4dd9-46d3-9b19-d065fab19bfe?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aeff159fc-4dd9-46d3-9b19-d065fab19bfe",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-14T20:56:29.095Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:dcfa5147-653d-4581-b92d-7752661af6ae",
-    "companyId": "company_53e271341859edb11968a03fc49315e3",
-    "company": "Terac",
-    "companyDomain": "terac.com",
-    "role": "US Small Business Owners: Interview on Business Growth",
-    "applyUrl": "https://www.landed.jobs/jobs/dcfa5147-653d-4581-b92d-7752661af6ae?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Adcfa5147-653d-4581-b92d-7752661af6ae",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-14T20:23:42.403Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:a881463a-67fc-4277-bc9a-07f75b06822c",
-    "companyId": "company_058d856d8116783c6d149db72d89bbe8",
-    "company": "Anchor Home",
-    "companyDomain": "anchorhomeinc.com",
-    "role": "Graphic Design Internship",
-    "applyUrl": "https://www.landed.jobs/jobs/a881463a-67fc-4277-bc9a-07f75b06822c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aa881463a-67fc-4277-bc9a-07f75b06822c",
-    "location": "Timonium, MD",
-    "locations": [
-      "Timonium, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "intern",
-    "skills": [],
-    "posted": "2026-12-14T20:14:25.995Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:fd3f0df8-1df7-43ca-99a0-8e3bb3f155ba",
-    "companyId": "company_2d107b753d67fc802152c998a32c1b4b",
-    "company": "Ruggable",
-    "companyDomain": "ruggable.com",
-    "role": "Senior Creative Designer, Constructed Rugs (Contract)",
-    "applyUrl": "https://www.landed.jobs/jobs/fd3f0df8-1df7-43ca-99a0-8e3bb3f155ba?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Afd3f0df8-1df7-43ca-99a0-8e3bb3f155ba",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T20:04:30.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:4cb3c92a-aaf6-4b7b-bb80-5b5ee736acf4",
-    "companyId": "company_facbe21fa5ecd39fe494c1046ede0c6d",
-    "company": "ELEVI Associates",
-    "companyDomain": "elevi.net",
-    "role": "UI/UX Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/4cb3c92a-aaf6-4b7b-bb80-5b5ee736acf4?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A4cb3c92a-aaf6-4b7b-bb80-5b5ee736acf4",
-    "location": "Columbia, MD",
-    "locations": [
-      "Columbia, MD"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [
-      "NodeJS",
-      "Java",
-      "AWS"
-    ],
-    "posted": "2026-12-14T20:04:08.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:ed85a4da-0587-4b86-8a7a-652a32bf9a67",
-    "companyId": "company_2d107b753d67fc802152c998a32c1b4b",
-    "company": "Ruggable",
-    "companyDomain": "ruggable.com",
-    "role": "Textile Designer (Contract)",
-    "applyUrl": "https://www.landed.jobs/jobs/ed85a4da-0587-4b86-8a7a-652a32bf9a67?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Aed85a4da-0587-4b86-8a7a-652a32bf9a67",
-    "location": "Los Angeles, CA",
-    "locations": [
-      "Los Angeles, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-14T19:26:18.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:025d0863-7d5e-4735-a6b0-063d00cdf364",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Design Strategy - Ford Global Dealer Experience | Retail Design Team",
-    "applyUrl": "https://www.landed.jobs/jobs/025d0863-7d5e-4735-a6b0-063d00cdf364?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A025d0863-7d5e-4735-a6b0-063d00cdf364",
-    "location": "Allen Park, MI",
-    "locations": [
-      "Allen Park, MI"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T18:59:50.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:736492af-a8ee-46a1-9bf1-1feb4a167f9d",
-    "companyId": "company_dea429fff1c1dd840031838ee7c7c368",
-    "company": "TrellisWare Technologies",
-    "companyDomain": "trellisware.com",
-    "role": "Lead UX Designer, Applications",
-    "applyUrl": "https://www.landed.jobs/jobs/736492af-a8ee-46a1-9bf1-1feb4a167f9d?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A736492af-a8ee-46a1-9bf1-1feb4a167f9d",
-    "location": "San Diego, CA",
-    "locations": [
-      "San Diego, CA"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-14T18:45:46.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3ba7e95c-bc65-4af7-8435-4ce1d6c95632",
-    "companyId": "company_329844120e4ec2be92d0f2fa16c29be6",
-    "company": "M3USA",
-    "companyDomain": "mdlinx.com",
-    "role": "Research Operations Coordinator",
-    "applyUrl": "https://www.landed.jobs/jobs/3ba7e95c-bc65-4af7-8435-4ce1d6c95632?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3ba7e95c-bc65-4af7-8435-4ce1d6c95632",
-    "location": "Fort Washington, PA",
-    "locations": [
-      "Fort Washington, PA"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "entry",
-    "skills": [],
-    "posted": "2026-12-14T18:11:27.449Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d047cecd-768a-4454-ad22-c1f075bb40e1",
-    "companyId": "company_aa9f6af4d9672581ff617dd33c33dbb3",
-    "company": "Celerion",
-    "companyDomain": "celerion.com",
-    "role": "Research Screening Specialist - Lincoln, Nebraska",
-    "applyUrl": "https://www.landed.jobs/jobs/d047cecd-768a-4454-ad22-c1f075bb40e1?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3Ad047cecd-768a-4454-ad22-c1f075bb40e1",
-    "location": "Lincoln, NE",
-    "locations": [
-      "Lincoln, NE"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "entry",
-    "skills": [
-      "swift"
-    ],
-    "posted": "2026-12-14T16:51:41.334Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:70173597-502c-465f-bae8-76d657de0290",
-    "companyId": "company_c872d5dd0f380238255b681650f2c202",
-    "company": "Delta Solutions & Strategies",
-    "companyDomain": "deltasands.com",
-    "role": "Graphics and Presentation Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/70173597-502c-465f-bae8-76d657de0290?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A70173597-502c-465f-bae8-76d657de0290",
-    "location": "Washington, D.C., DC",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "hybrid",
-    "region": "us",
-    "family": "design_research",
-    "level": "",
-    "skills": [],
-    "posted": "2026-12-14T16:29:30.077Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:6a41dc9e-99e6-4cad-9b9d-f4234c05ec81",
-    "companyId": "company_efee23739c45f4030e1a096d2ac1d3d6",
-    "company": "Cricut",
-    "companyDomain": "cricut.com",
-    "role": "Digital Content Art Director",
-    "applyUrl": "https://www.landed.jobs/jobs/6a41dc9e-99e6-4cad-9b9d-f4234c05ec81?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A6a41dc9e-99e6-4cad-9b9d-f4234c05ec81",
-    "location": "South Jordan, UT",
-    "locations": [
-      "South Jordan, UT"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-14T15:18:42.427Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:3abdec28-cb8f-4d18-bdb1-a2f3d807bd6c",
-    "companyId": "company_a2cb2fc869404268ebc2707e830efb94",
-    "company": "Cresco Labs",
-    "companyDomain": "crescolabs.com",
-    "role": "Senior Graphic Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/3abdec28-cb8f-4d18-bdb1-a2f3d807bd6c?utm_source=github&utm_medium=referral&utm_campaign=github-product-designer-jobs&utm_content=job%3A3abdec28-cb8f-4d18-bdb1-a2f3d807bd6c",
-    "location": "Chicago, IL",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "",
-    "region": "us",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-14T14:46:16.000Z",
+    "posted": "2026-12-16T00:39:00.728Z",
     "companyTier": "U",
     "companyBadges": []
   }
